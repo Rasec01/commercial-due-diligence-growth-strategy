@@ -10,7 +10,7 @@ Independent student project from public information. Not commissioned by or conn
 3. Club economics by country, with ramp-up (done)
 4. Entry route: build, buy or franchise (done)
 5. Sensitivities, including price elasticity as an assumed range (done)
-6. Excel model and consulting deck
+6. Excel model and consulting deck (done; `scripts/build_workbook.py` writes the workbook)
 
 ## Source grades
 - **A**: official statistics and company filings
@@ -37,11 +37,16 @@ Independent student project from public information. Not commissioned by or conn
 - Grade C prices are the lowest found by third parties at some clubs, not national prices.
 
 ## Club economics
-- **Spain's revenue per club** is Basic-Fit's 2025 Spanish revenue (2Playbook, via BDO) over the average number of clubs. Members per club are the group average, so revenue per member is derived, not reported.
-- **Staff costs** scale fully with hourly labour costs. **Rent and other costs** move half of the local price gap, because no public source gives gym rents by country. Moving that from none to all shifts both countries but keeps Portugal ahead.
+- **Period**: twelve months to June 2026, built as 2025 less its first half plus the first half of 2026.
+- **Spain's revenue per club** is Basic-Fit's reported Spanish revenue over the average number of clubs. Members per club are the group average, so revenue per member is derived, not reported.
+- **Costs** start from the France, Spain and Germany segment: revenue less underlying EBITDA less rent, less marketing at 4.8% and country overhead at €23k per club. Country overhead is group overhead less corporate costs, spread over all owned clubs.
+- **Staff** are 29% of those costs, the group's share, because the segment doesn't publish the split. They move with gym pay per hour (Eurostat, NACE R93.13, 2024).
+- **Other costs and rent** move half of the local price gap, because no public source gives gym rents by country.
+- **A mature club** earns 7% more revenue than the average one. That is what closes the gap between the average Basic-Fit club's profit and the €369k reported for mature clubs. The same uplift is used for Mexico, as a judgement.
 - **Portugal** charges the Spanish customer price; the higher VAT comes out of revenue.
 - **Mexico** uses Smart Fit's build cost for all its countries, because it gives none for Mexico.
-- **Discount rates** are in euros: German ten-year yield, equity premium, country premium and debt cost, weighted 65/35.
+- **Build cost** is €1.47m, the first-half 2026 figure. First halves have run a little above full years.
+- **Discount rates**: 8.7% for Spain is Basic-Fit's own. Other countries add the gap given by country risk and tax.
 - Not included: resale value, tax on dividends, currency moves, members lost by nearby Basic-Fit clubs in Spain.
 
 ## Entry route
@@ -49,10 +54,15 @@ Independent student project from public information. Not commissioned by or conn
 - **Rebranding** costs €0.66m per club: Basic-Fit's €1.4m all-in figure for McFit Spain, less the price net of cash (€31m) over the 42 clubs it kept. The €31m covered 47 clubs, so the split is approximate.
 - **Building** already includes a country team in the programme figures. Buying is compared per club, without one.
 - **Franchising**: Basic-Fit's stated 7% royalty, less a support team at a quarter of a stand-alone one (judgement). Entry fees, the local marketing charge and the franchisee's own head office are left out, so real franchisee returns would be lower.
-- **Synergym's price isn't public.** The range is 6 to 8 times 2025 EBITDA, a press estimate.
+- **Synergym's price isn't public.** The range is 2Playbook's estimate, about 8 to 11 times 2025 EBITDA.
 - **Be-Fit's profit isn't public**, so its price can't be shown as a multiple. The price may include property or growth sites that weren't disclosed.
 - **Growth in Portugal** is computed from two yearly totals read through a secondary source.
 - Smart Fit's Mexican franchise terms (7% royalty, 3% advertising) come from a franchise directory and are used only for context.
+
+## First clubs in Portugal
+- Population by municipality is INE's revised table for the end of 2025 (Quadro 3.1), 20 largest municipalities by people aged 15 to 64.
+- Lisbon's area is the 10 of those 20 in Greater Lisbon and the Setúbal peninsula. Porto's is the 5 in its metropolitan area.
+- Members are from 2024 and population from the end of 2025, so the national rate is slightly low.
 
 ## Sensitivities
 - **Elasticity evidence is indirect.** German running clubs: -1.06 to -2.52, from what members said they would pay. England: -0.29 for workouts, but per visit and including home exercise. US gyms: about -1, our calculation from a trade group's survey whose text and chart disagree. The lower customer figure is used.
@@ -60,18 +70,17 @@ Independent student project from public information. Not commissioned by or conn
 - **Club costs stay fixed when members change.** With fixed costs, any elasticity weaker than -1 favours a price rise and any stronger one favours a cut. Real costs and crowding would rise with members, so gains from price cuts are overstated.
 - **Members lost from own clubs** count as no new revenue. The 0% to 10% range is judgement.
 - **Test cases** share one discount-rate change and one club life across countries. Other inputs move independently. The random seed is fixed.
-- **Ranges lean to the downside**, mainly through Portugal's build cost and Spain's own-club losses.
-- **Latest members per club** comes from the Q3 2026 call. The base case stays on 2025 so that members, revenue and costs cover the same year.
+- **Ranges lean to the downside**, mainly through club costs in Spain and Portugal and Portugal's build cost.
 
 ## Checks against figures not used to build the model
-- Spain's club margin is 42%. Synergym reports an average above 40%.
-- Spain's build cost is €1.23m. Synergym says close to €1m.
-- Spain's club covers its costs at 1,670 members. Basic-Fit says 1,400 to 1,500, so the model's costs are on the high side.
-- The average Basic-Fit club makes €309k in the model. Basic-Fit reports €369k for mature clubs.
+- A mature club has 3,208 members in the model. Basic-Fit said 3,200 in October 2026.
+- Spain's club margin is 41%. Synergym reports an average above 40%. The same method gives France 31%, and Basic-Fit says the two are similar. See the audit note.
+- Spain's build cost is €1.36m. Synergym says close to €1m.
+- Spain's club covers its costs at 1,879 members. Basic-Fit says 1,400 to 1,500, so the model's costs may be on the high side.
 
 ## Known limits
 - Mexico's 2027 tax reform keeps the 30% rate but limits deductions. The model tests a 35% effective rate; the real effect isn't known yet.
-- Basic-Fit's own page moved Spanish prices from 24.99, 29.99 and 34.99 to 25.99, 32.99 and 35.99 in December 2026. Its 2025 revenue per member is from before that rise.
+- Basic-Fit's own page moved Spanish prices from 24.99, 29.99 and 34.99 to 25.99, 32.99 and 35.99 in December 2026. The revenue used here is from before that rise.
 - Fitness UP's site says both "more than 50" and "more than 70" gyms, and counts some that haven't opened.
 - DENUE lists 329 Smart Fit gyms; the company reports 465. The register misses gyms, so it can't be used as a full competitor map.
 - No price elasticity for a European low-cost gym was found. See Sensitivities.

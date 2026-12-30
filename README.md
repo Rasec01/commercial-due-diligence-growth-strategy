@@ -2,7 +2,11 @@
 
 Spain, Portugal or Mexico? A market-entry study built on official statistics and company filings.
 
-**Status: steps 1 to 5 of 6: market size, competitors and prices, club economics, entry route, sensitivities.** No final recommendation yet.
+**Recommendation: approve a staged entry into Portugal, not 100 clubs at once.**
+
+- **Portugal**: build 10 clubs first, around Lisbon, then go to 30 if members, build cost and margin hold. 30 clubs are worth about €15m.
+- **Spain**: check the margin of mature Spanish clubs before approving more. Below about 38%, new clubs lose value.
+- **Mexico**: don't build. A franchise partner is the one route that paid in the tests; buying a chain wasn't tested.
 
 ## Market size
 
@@ -36,35 +40,34 @@ Spain's industry report puts the market at €3,235m, more than twice the offici
 
 ## What one club earns
 
-| Base case, per club | Spain | Portugal | Mexico |
+| A mature club | Spain | Portugal | Mexico |
 |---|---|---|---|
-| Yearly revenue | €800k | €787k | €690k |
-| Profit after rent, before marketing and head office | €339k (42%) | €366k (47%) | €299k (43%) |
-| Cost to build | €1.23m | €1.16m | €1.00m |
-| Return over 15 years (IRR, after tax) | 11.9% | 15.4% | 11.6% |
-| Discount rate | 7.8% | 7.9% | 8.5% |
-| Value created (NPV) | €0.41m | €0.74m | €0.23m |
-| Drop in members or price that wipes out the value | 8% | 14% | 6% |
-| 30 clubs, after paying for a country team | €9m | €11m | -€12m |
-| 100 clubs, after paying for a country team | €25m | €42m (but see market size) | -€20m |
+| Yearly revenue | €892k | €877k | €738k |
+| Profit after rent, before marketing and head office | €370k (41%) | €424k (48%) | €347k (47%) |
+| Cost to build | €1.36m | €1.28m | €1.00m |
+| Return over 15 years (IRR, after tax) | 11.9% | 17.0% | 14.8% |
+| Discount rate | 8.7% | 8.8% | 9.4% |
+| Value created (NPV) | €0.34m | €0.87m | €0.42m |
+| 30 clubs, after paying for a country team | €7m | €15m | -€6m |
+| 100 clubs, after paying for a country team | €19m | €53m (but see market size) | -€4m |
 
-- **Portugal earns the most per club**, mainly because wages are lower. The market is too small for 100 clubs, so the 30-club line is the realistic one.
-- **Portugal's lead depends on build cost.** VivaGym's announced budget works out at about €1.85m per new club, though it may include other spending. At that cost, 30 clubs would lose €7m.
-- **Mexico's clubs are profitable, but not enough to pay for a stand-alone country team.** With half the team, 30 clubs roughly break even.
-- **Margins for error are thin everywhere.** 10% fewer members makes all three programmes lose money.
-- **The base case is cautious.** It uses average clubs, including young ones, and then adds a ramp-up. With revenue 7% higher, in line with Basic-Fit's mature clubs, 30 clubs are worth €20m in Spain, €22m in Portugal and -€4m in Mexico.
+- **Portugal earns the most per club**, because wages and building costs are lower. The market is too small for 100 clubs, so the 30-club line is the realistic one.
+- **Portugal's lead depends on build cost.** VivaGym's announced budget works out at about €1.85m per new club, though it may include other spending. At that cost, 30 clubs roughly break even.
+- **Spain depends on a margin that needs checking.** The model gives a mature Spanish club 41% and a French one 31%. Basic-Fit says the two are similar. At France's margin, 30 Spanish clubs lose €13m.
+- **Mexico's clubs are profitable, but not enough to pay for a stand-alone country team.** The model also assumes a newcomer matches Smart Fit, which has 494 gyms there.
+- **Margins for error are thin.** 10% fewer members makes 30 clubs lose money in all three countries.
 
-Spain and Portugal start from Basic-Fit's own club costs, moved to local wages and prices. Mexico uses Smart Fit's reported Mexican gyms. The judgement calls are listed in [data/assumptions.csv](data/assumptions.csv).
+Spain and Portugal start from the reported costs of Basic-Fit's France, Spain and Germany segment for the twelve months to June 2026, moved to local gym pay and prices. Mexico uses Smart Fit's reported Mexican gyms. The judgement calls are listed in [data/assumptions.csv](data/assumptions.csv), and [docs/AUDIT.md](docs/AUDIT.md) records what changed after the audit.
 
 ## Build, buy or franchise
 
 | Value to Basic-Fit (NPV) | Spain | Portugal | Mexico |
 |---|---|---|---|
-| Build 30 clubs | €9m | €11m | -€12m |
-| Franchise 30 clubs at a 7% royalty | €6m | €6m | €4m |
-| Franchisee's return, against its discount rate | 8.1% vs 7.8% | 11.5% vs 7.9% | 7.7% vs 8.5% |
-| Highest price per club worth paying, before rebranding | €1.09m | €1.40m | not tested |
-| Price per club at which buying equals building | €0.68m | €0.66m | not tested |
+| Build 30 clubs | €7m | €15m | -€6m |
+| Franchise 30 clubs at a 7% royalty | €7m | €7m | €4m |
+| Franchisee's return, against its discount rate | 8.1% vs 8.7% | 13.3% vs 8.8% | 11.0% vs 9.4% |
+| Highest price per club worth paying, before rebranding | €1.17m | €1.68m | not tested |
+| Price per club at which buying equals building | €0.83m | €0.80m | not tested |
 
 What chains have sold for, per club:
 
@@ -73,32 +76,47 @@ What chains have sold for, per club:
 | Basic-Fit bought McFit Spain, 2024 | 42 kept | €0.74m, about €1.4m with rebranding |
 | Basic-Fit bought Speedfit and Kraftwerk, 2026 | 26 | €1.00m |
 | Basic-Fit bought wellyou, Germany, 2026 | 41 | €1.27m (5.3x club EBITDA) |
-| VivaGym is buying Synergym, Spain | 160 | €1.0m to €1.4m (press estimate) |
+| VivaGym is buying Synergym, Spain | 160 | €1.3m to €1.9m (press estimate) |
 | Planet Fitness bought Be-Fit, Portugal, 2026 | 25 | €4.0m to €4.1m |
 
-- **Building beats buying at recent prices.** Only the McFit deal comes close to the price where the two are equal.
-- **Buying in Portugal looks expensive.** Planet Fitness paid about three times the most this model can justify.
-- **This depends on how long a club lasts.** Over 30 years instead of 15, the most worth paying rises to €1.86m in Spain and €2.28m in Portugal. That covers most deals, but not Be-Fit's price. Building would gain from a longer life too.
-- **Franchising is the only route that makes money for Basic-Fit in Mexico, but franchisees would lose.** They can afford a royalty of about 5.5%, not 7%. At 5.5%, 30 clubs are worth €2m to Basic-Fit and franchisees only just cover their cost of capital.
-- **Franchising in Spain needs none of Basic-Fit's own building money**, but leaves franchisees almost no margin for error.
-- **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 244,000 members, 31% of the 2024 total. Membership would have to grow 7% a year for four years. It grew 10% in 2024.
+- **In Spain, buy only when it is cheap.** McFit's price beat building. The others didn't.
+- **In Portugal, build.** Planet Fitness paid more than twice the most this model can justify.
+- **This depends on how long a club lasts.** Over 30 years instead of 15, the most worth paying rises to €1.88m in Spain and €2.57m in Portugal. That covers most deals, but not Be-Fit's price. Building would gain from a longer life too.
+- **In Mexico, franchising makes money for Basic-Fit and building does not.** Buying a chain was not tested. It works for franchisees only if they match Smart Fit's clubs.
+- **Franchising in Spain doesn't pay franchisees enough.** They can afford a royalty of about 5.9%, not 7%.
+- **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 269,000 members, 35% of the 2024 total. Membership would have to grow 8% a year for four years. It grew 10% in 2024.
+
+## Where the first 10 clubs could go
+
+**Around Lisbon.** It holds 9 of Portugal's 12 largest municipalities. At the national rate of gym membership, 10 clubs would need 17% of the members there today, against 43% around Porto.
+
+| Municipality | People aged 15 to 64 | Share of local gym members one club needs |
+|---|---|---|
+| Lisboa | 441,000 | 7% |
+| Sintra | 310,000 | 10% |
+| Vila Nova de Gaia | 210,000 | 14% |
+| Porto | 180,000 | 17% |
+| Loures | 156,000 | 19% |
+| Cascais | 156,000 | 19% |
+
+Local membership isn't published, so every place gets the national rate. Rivals' clubs and commuters are not counted, so this is a starting list and not a site plan.
 
 ## What would change the answer
 
 | 30 clubs | Spain | Portugal | Mexico |
 |---|---|---|---|
-| Value in the base case | €9m | €11m | -€12m |
-| Change in members that brings value to zero | -6% | -7% | +10% |
-| Rise in build cost that brings value to zero | 29% | 36% | loses already |
-| Share of 20,000 test cases that make money | 54% | 49% | 14% |
-| Same, with Spain and Portugal at Basic-Fit's latest members per club | 72% | 65% | 14% |
+| Value in the base case | €7m | €15m | -€6m |
+| Change in members that brings value to zero | -4% | -9% | +6% |
+| Rise in club costs that brings value to zero | 7% | 15% | loses already |
+| Rise in build cost that brings value to zero | 20% | 44% | loses already |
+| Share of 20,000 test cases that make money | 35% | 49% | 27% |
 
-The test cases move members, prices, costs, build cost, team size, discount rate and club life together, evenly across the ranges in [data/ranges.csv](data/ranges.csv). Many of those ranges are judgement, so these are shares of cases, not probabilities.
+The test cases move members, prices, costs, build cost, team size, discount rate and club life together, evenly across the ranges in [data/ranges.csv](data/ranges.csv). Many of those ranges are judgement and they lean to the downside, so these are shares of cases, not probabilities.
 
-- **Members matter most.** They outweigh every other input in all three countries. The latest figure, 3,035 per club against 2,902 in the base case, lifts 30 clubs to €16m in Spain and €18m in Portugal.
-- **Spain and Portugal are close to a tie.** Portugal's lead disappears with 1% fewer members or a 6% dearer build.
-- **Spain's hidden risk is its own clubs.** If 5.8% of a new club's members come from another Basic-Fit club, the gain is gone. The base case ignores this, and Basic-Fit publishes no figure.
-- **Mexico stays negative in most cases.** It needs about 10% more members, or a country team at 37% of full size.
+- **Members and club costs matter most.** In Spain, costs run up to the level that would give it France's margin.
+- **Spain's other risk is its own clubs.** If 4.3% of a new club's members come from another Basic-Fit club, the gain is gone. The base case ignores this, and Basic-Fit publishes no figure.
+- **Portugal can absorb more bad news than Spain**, but not everything at once.
+- **Mexico needs about 6% more members than Smart Fit's own clubs, or a country team at about two thirds of full size.**
 
 ### Price
 
@@ -106,10 +124,10 @@ No study found measures a European low-cost gym. The nearest ones ([data/elastic
 
 | Value of 30 clubs after a 10% price rise | Spain | Portugal |
 |---|---|---|
-| Members barely react (-0.3) | €20m | €22m |
-| Members react in proportion (-1) | €9m | €11m |
-| Members react strongly (-2) | -€5m | -€4m |
-| Strongest reaction before value reaches zero | -1.6 | -1.7 |
+| Members barely react (-0.3) | €18m | €26m |
+| Members react in proportion (-1) | €7m | €15m |
+| Members react strongly (-2) | -€8m | -€1m |
+| Strongest reaction before value reaches zero | -1.5 | -2.0 |
 
 The evidence can't say whether a price rise or a price cut would pay, so the case for entry shouldn't rest on either.
 
@@ -119,6 +137,7 @@ Definitions differ between Europe and Mexico: see [docs/DESIGN.md](docs/DESIGN.m
 python -m cdd            # rebuild outputs/
 python -m pytest         # tests
 python scripts/fetch_eurostat.py   # refresh Eurostat inputs
+pip install openpyxl && python scripts/build_workbook.py model.xlsx   # Excel version with live formulas
 ```
 
 Independent student project. Not connected with Basic-Fit. Not investment advice.

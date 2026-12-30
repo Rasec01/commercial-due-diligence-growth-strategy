@@ -1,7 +1,7 @@
 """How far things can move before the answer changes. Values are millions of euros for 30 clubs."""
 import random
 
-from . import competitors as c, data as d, economics as e
+from . import competitors as c, economics as e
 
 CLUBS = 30
 ELASTICITIES = (0.0, -0.3, -0.5, -1.0, -1.5, -2.0, -2.5)
@@ -56,13 +56,7 @@ def linear(country, rate, years):
     return base, {k: f(**{k: 2.0}) - base for k in ("members", "costs", "capex", "team_size")}
 
 
-def latest_members():
-    """Basic-Fit's members per club in Q3 2026 against the 2025 average used in the base case."""
-    f = d.facts()
-    return f["bf_members_per_club_q3_2026"]["value"] / f["bf_members_per_club"]["value"]
-
-
-def many_cases(draws=20000, seed=7, europe_members=1.0):
+def many_cases(draws=20000, seed=7):
     """All levers move together, evenly across their ranges. Shares of cases, not probabilities."""
     rng = random.Random(seed)
     span = {g: ranges(g) for g in e.COUNTRIES}
@@ -73,7 +67,6 @@ def many_cases(draws=20000, seed=7, europe_members=1.0):
         now = {}
         for g in e.COUNTRIES:
             x = {k: rng.uniform(*span[g][k]) for k in ("members", "price", "costs", "capex", "team_size")}
-            x["members"] *= 1 if g == "MX" else europe_members
             lost = rng.uniform(*span[g]["own_members_lost"]) if g == "ES" else 0
             base, slope = table[g, r, y]
             now[g] = (base + slope["members"] * (x["members"] * x["price"] * (1 - lost) - 1)
@@ -96,5 +89,4 @@ def summary():
             "portugal_equals_spain_at": portugal_against_spain(),
             "price": {g: {str(p): price_change(g, p) for p in (-0.1, 0.1)} for g in e.COUNTRIES},
             "bearable_elasticity_10_percent_rise": {g: bearable_elasticity(g, 0.1) for g in e.COUNTRIES},
-            "latest_members": {"uplift": latest_members(), **{g: value(g, members=latest_members()) for g in ("ES", "PT")}},
-            "many_cases": many_cases(), "many_cases_latest_members": many_cases(europe_members=latest_members())}
+            "many_cases": many_cases()}

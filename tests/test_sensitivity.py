@@ -32,9 +32,9 @@ def test_draws_repeat_and_shares_add_up():
 
 def test_readme_matches_the_sensitivities():
     text = (d.ROOT / "README.md").read_text(encoding="utf-8")
-    x, y = s.many_cases(), s.many_cases(europe_members=s.latest_members())
+    x = s.many_cases()
     row = lambda m: " | ".join(f"{m['countries'][g]['share_positive']:.0%}" for g in e.COUNTRIES)
-    assert row(x) in text and row(y) in text
+    assert row(x) in text
     assert f"{s.break_even('ES')['own_members_lost']:.1%}" in text
     for g in e.COUNTRIES:
         assert f"{s.break_even(g)['members'] - 1:+.0%}" in text

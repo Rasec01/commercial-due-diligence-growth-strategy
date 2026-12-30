@@ -1,5 +1,6 @@
 """Load official datasets and sourced facts. Nothing is typed into the model."""
 import csv
+import functools
 import itertools
 import json
 from pathlib import Path
@@ -8,16 +9,19 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 
 
+@functools.lru_cache(maxsize=None)
 def facts():
     with open(ROOT / "data" / "facts.csv", encoding="utf-8") as f:
         return {r["id"]: {**r, "value": float(r["value"])} for r in csv.DictReader(f)}
 
 
+@functools.lru_cache(maxsize=None)
 def rows(name):
     with open(RAW / name, encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
+@functools.lru_cache(maxsize=None)
 def eurostat(name):
     """Return [(dimensions, value)] from a saved Eurostat JSON-stat response."""
     d = json.loads((RAW / name).read_text())

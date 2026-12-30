@@ -1,5 +1,5 @@
 """Build, buy or franchise. Thousands of euros unless a name says millions."""
-from . import competitors as c, data as d, economics as e, market
+from . import competitors as c, data as d, economics as e
 
 
 def running_club(country, years=None, **shift):
@@ -37,7 +37,8 @@ def buy(country):
     beats_building = ceiling - max(e.summary(country)["npv"], 0)
     profit = k["revenue"] - k["costs"]
     return {"running_club_value": running_club(country), "conversion": conversion(), "ceiling": ceiling,
-            "ceiling_multiple": ceiling / profit, "ceiling_if_club_lasts_30_years": running_club(country, 30) - conversion(), "price_that_ties_with_building": beats_building,
+            "ceiling_multiple": ceiling / profit, "ceiling_if_club_lasts_30_years": running_club(country, 30) - conversion(),
+            "price_that_ties_with_building": beats_building,
             "tie_multiple": beats_building / profit}
 
 
@@ -72,7 +73,7 @@ def franchise(country, clubs=100, royalty=None):
 def portugal_room(own=30, years=4):
     """Members that new clubs need by 2030 against members the market may add."""
     f = d.facts()
-    m, per_club = f["pt_members"]["value"] * 1000, f["bf_members_per_club"]["value"] / 1000
+    m, per_club = f["pt_members"]["value"] * 1000, e.club("PT")["members"] / 1000
     rivals = 100 - 46  # VivaGym's stated plan
     growth = f["pt_member_growth"]["value"] / 100
     need = (own + rivals) * per_club
@@ -80,13 +81,7 @@ def portugal_room(own=30, years=4):
             "growth_needed": (1 + need / m) ** (1 / years) - 1, "growth_2024": growth}
 
 
-def mexico_at_bearable_royalty(clubs=100):
-    """The franchisee earns exactly its cost of capital, so this is the best case for Basic-Fit."""
-    x = franchise("MX", clubs)["highest_royalty_franchisee_can_bear"]
-    return franchise("MX", clubs, x)["value_to_basic_fit_m"]
-
-
 def summary():
-    return {"mexico_at_bearable_royalty_m": {n: mexico_at_bearable_royalty(n) for n in (30, 100)}, "deals": deals(), "buy": {g: buy(g) for g in ("ES", "PT")},
+    return {"deals": deals(), "buy": {g: buy(g) for g in ("ES", "PT")},
             "franchise": {g: {n: franchise(g, n) for n in (30, 100)} for g in e.COUNTRIES},
             "portugal_room": portugal_room()}

@@ -1,10 +1,12 @@
 """Competitors and prices on one basis: euros a month, without VAT."""
 import csv
+import functools
 
 from . import data as d
 from .market import gym_users_mexico
 
 
+@functools.lru_cache(maxsize=None)
 def table(name):
     with open(d.ROOT / "data" / name, encoding="utf-8") as f:
         return list(csv.DictReader(f))

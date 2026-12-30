@@ -1,214 +1,227 @@
 {
  "clubs": {
   "ES": {
-   "members": 2902.0,
-   "yield": 22.9596,
-   "revenue": 799.5444,
-   "costs": 460.0755,
-   "staff": 99.1396,
-   "other": 194.0674,
-   "rent": 166.8685,
+   "members": 3208.1614,
+   "yield": 23.1679,
+   "revenue": 891.9162,
+   "costs": 522.3097,
+   "staff": 142.8141,
+   "other": 379.4956,
    "marketing_share": 0.048,
    "maintenance": 60.0,
-   "capex": 1234.2945,
-   "profit": 339.4689,
-   "margin": 0.4246,
-   "roic": 0.275,
-   "discount_rate": 0.0782,
-   "npv": 411.8431,
-   "irr": 0.1195,
-   "payback_years": 7.2704,
-   "break_even_members": 2674.5249,
-   "break_even_yield": 21.1599
+   "capex": 1364.2203,
+   "profit": 369.6065,
+   "margin": 0.4144,
+   "roic": 0.2709,
+   "discount_rate": 0.087,
+   "npv": 341.9815,
+   "irr": 0.1194,
+   "payback_years": 7.2758,
+   "break_even_members": 3009.6888,
+   "break_even_yield": 21.7346
   },
   "PT": {
-   "members": 2902.0,
-   "yield": 22.5863,
-   "revenue": 786.5437,
-   "costs": 420.6547,
-   "staff": 72.8526,
-   "other": 187.0056,
-   "rent": 160.7965,
+   "members": 3208.1614,
+   "yield": 22.7912,
+   "revenue": 877.4135,
+   "costs": 453.1,
+   "staff": 87.623,
+   "other": 365.477,
    "marketing_share": 0.048,
    "maintenance": 60.0,
-   "capex": 1157.5828,
-   "profit": 365.889,
-   "margin": 0.4652,
-   "roic": 0.3161,
-   "discount_rate": 0.0791,
-   "npv": 737.1875,
-   "irr": 0.1539,
-   "payback_years": 6.1843,
-   "break_even_members": 2509.2346,
-   "break_even_yield": 19.5294
+   "capex": 1279.4336,
+   "profit": 424.3135,
+   "margin": 0.4836,
+   "roic": 0.3316,
+   "discount_rate": 0.0879,
+   "npv": 871.4072,
+   "irr": 0.1703,
+   "payback_years": 5.7534,
+   "break_even_members": 2720.4038,
+   "break_even_yield": 19.3261
   },
   "MX": {
-   "members": 2503.9252,
+   "members": 2678.5583,
    "yield": 22.9562,
-   "revenue": 689.7662,
+   "revenue": 737.873,
    "costs": 390.4077,
    "marketing_share": 0.075,
    "maintenance": 48.9734,
    "capex": 998.8584,
-   "profit": 299.3585,
-   "margin": 0.434,
-   "roic": 0.2997,
-   "discount_rate": 0.0853,
-   "npv": 233.9232,
-   "irr": 0.1157,
-   "payback_years": 7.4018,
-   "break_even_members": 2354.5067,
-   "break_even_yield": 21.5863
+   "profit": 347.4654,
+   "margin": 0.4709,
+   "roic": 0.3479,
+   "discount_rate": 0.0941,
+   "npv": 417.371,
+   "irr": 0.1482,
+   "payback_years": 6.3285,
+   "break_even_members": 2396.2537,
+   "break_even_yield": 20.5367
   }
  },
  "scenarios": {
   "ES": {
    "base": {
-    "club_npv": 411.8431,
-    "irr": 0.1195,
-    "programme_30": 9.004,
-    "programme_100": 25.4222
+    "club_npv": 341.9815,
+    "irr": 0.1194,
+    "programme_30": 6.9124,
+    "programme_100": 18.7522
    },
-   "mature_club_revenue": {
-    "club_npv": 778.281,
-    "irr": 0.1526,
-    "programme_30": 19.7992,
-    "programme_100": 58.3166
+   "average_club_revenue": {
+    "club_npv": -18.4175,
+    "irr": 0.0852,
+    "programme_30": -3.6775,
+    "programme_100": -13.1104
    },
    "members_10_fewer": {
-    "club_npv": -113.5633,
-    "irr": 0.0658,
-    "programme_30": -6.4745,
-    "programme_100": -21.7425
+    "club_npv": -210.806,
+    "irr": 0.0652,
+    "programme_30": -9.3305,
+    "programme_100": -30.1193
    },
    "price_10_lower": {
-    "club_npv": -113.5633,
-    "irr": 0.0658,
-    "programme_30": -6.4745,
-    "programme_100": -21.7425
+    "club_npv": -210.806,
+    "irr": 0.0652,
+    "programme_30": -9.3305,
+    "programme_100": -30.1193
    },
    "costs_10_higher": {
-    "club_npv": 76.927,
-    "irr": 0.0863,
-    "programme_30": -0.8627,
-    "programme_100": -4.6425
+    "club_npv": -17.5425,
+    "irr": 0.0853,
+    "programme_30": -3.6518,
+    "programme_100": -13.033
    },
    "build_20_dearer": {
-    "club_npv": 200.5861,
-    "irr": 0.096,
-    "programme_30": 2.7803,
-    "programme_100": 6.4581
+    "club_npv": 106.4509,
+    "irr": 0.0959,
+    "programme_30": -0.0084,
+    "programme_100": -2.0709
+   },
+   "costs_at_french_margin": {
+    "club_npv": -321.5544,
+    "irr": 0.0537,
+    "programme_30": -12.5847,
+    "programme_100": -39.9105
    }
   },
   "PT": {
    "base": {
-    "club_npv": 737.1875,
-    "irr": 0.1539,
-    "programme_30": 10.7213,
-    "programme_100": 41.7572
+    "club_npv": 871.4072,
+    "irr": 0.1703,
+    "programme_30": 14.58,
+    "programme_100": 52.7406
    },
-   "mature_club_revenue": {
-    "club_npv": 1117.0682,
-    "irr": 0.1878,
-    "programme_30": 21.9097,
-    "programme_100": 75.8067
+   "average_club_revenue": {
+    "club_npv": 497.7283,
+    "irr": 0.137,
+    "programme_30": 3.6028,
+    "programme_100": 19.7532
    },
    "members_10_fewer": {
-    "club_npv": 192.5066,
-    "irr": 0.1002,
-    "programme_30": -5.3209,
-    "programme_100": -7.0636
+    "club_npv": 298.2506,
+    "irr": 0.1181,
+    "programme_30": -2.2571,
+    "programme_100": 2.1438
    },
    "price_10_lower": {
-    "club_npv": 192.5066,
-    "irr": 0.1002,
-    "programme_30": -5.3209,
-    "programme_100": -7.0636
+    "club_npv": 298.2506,
+    "irr": 0.1181,
+    "programme_30": -2.2571,
+    "programme_100": 2.1438
    },
    "costs_10_higher": {
-    "club_npv": 414.4064,
-    "irr": 0.1226,
-    "programme_30": 1.2146,
-    "programme_100": 12.8258
+    "club_npv": 542.6016,
+    "irr": 0.1407,
+    "programme_30": 4.921,
+    "programme_100": 23.7145
    },
    "build_20_dearer": {
-    "club_npv": 532.9051,
-    "irr": 0.1268,
-    "programme_30": 4.7047,
-    "programme_100": 23.447
+    "club_npv": 644.0683,
+    "irr": 0.1415,
+    "programme_30": 7.9017,
+    "programme_100": 32.6717
+   },
+   "costs_at_french_margin": {
+    "club_npv": 264.565,
+    "irr": 0.1144,
+    "programme_30": -3.2466,
+    "programme_100": -0.8299
    },
    "build_at_vivagym_budget": {
-    "club_npv": 124.5878,
-    "irr": 0.0882,
-    "programme_30": -7.3213,
-    "programme_100": -13.1512
+    "club_npv": 362.8504,
+    "irr": 0.1144,
+    "programme_30": -0.3594,
+    "programme_100": 7.8465
    },
    "vivagym_price": {
-    "club_npv": 1268.0527,
-    "irr": 0.2007,
-    "programme_30": 26.3565,
-    "programme_100": 89.3397
+    "club_npv": 1430.0258,
+    "irr": 0.2163,
+    "programme_30": 30.9901,
+    "programme_100": 102.054
    }
   },
   "MX": {
    "base": {
-    "club_npv": 233.9232,
-    "irr": 0.1157,
-    "programme_30": -11.6853,
-    "programme_100": -20.0944
-   },
-   "mature_club_revenue": {
-    "club_npv": 507.3213,
+    "club_npv": 417.371,
     "irr": 0.1482,
-    "programme_30": -3.6479,
-    "programme_100": 4.1467
+    "programme_30": -6.3944,
+    "programme_100": -4.2256
+   },
+   "average_club_revenue": {
+    "club_npv": 159.1862,
+    "irr": 0.1157,
+    "programme_30": -13.9651,
+    "programme_100": -26.7759
    },
    "members_10_fewer": {
-    "club_npv": -158.0807,
-    "irr": 0.0629,
-    "programme_30": -23.2095,
-    "programme_100": -54.8518
+    "club_npv": 21.3616,
+    "irr": 0.0971,
+    "programme_30": -18.0065,
+    "programme_100": -38.8138
    },
    "price_10_lower": {
-    "club_npv": -158.0807,
-    "irr": 0.0629,
-    "programme_30": -23.2095,
-    "programme_100": -54.8518
+    "club_npv": 21.3616,
+    "irr": 0.0971,
+    "programme_30": -18.0065,
+    "programme_100": -38.8138
    },
    "costs_10_higher": {
-    "club_npv": -19.5625,
-    "irr": 0.0827,
-    "programme_30": -19.1373,
-    "programme_100": -42.5699
+    "club_npv": 177.37,
+    "irr": 0.1178,
+    "programme_30": -13.4319,
+    "programme_100": -25.1877
    },
    "build_20_dearer": {
-    "club_npv": 67.267,
-    "irr": 0.093,
-    "programme_30": -16.5847,
-    "programme_100": -34.8711
+    "club_npv": 249.0408,
+    "irr": 0.1225,
+    "programme_30": -11.3303,
+    "programme_100": -18.9279
    },
    "tax_35": {
-    "club_npv": 185.2906,
-    "irr": 0.1098,
-    "programme_30": -13.115,
-    "programme_100": -24.4064
+    "club_npv": 353.6421,
+    "irr": 0.1408,
+    "programme_30": -8.2631,
+    "programme_100": -9.7918
    }
   }
  },
  "checks": {
-  "group_profit": 308.6862,
-  "mature_profit_reported": 369.0,
-  "group_margin": 0.3569,
-  "spain_margin": 0.4246,
+  "spain_margin": 0.4144,
+  "france_margin": 0.3063,
+  "region_average_margin": 0.2669,
   "synergym_margin_reported": 0.4,
-  "spain_capex": 1234.2945,
+  "mature_members": 3208.1614,
+  "mature_members_reported": 3200.0,
+  "spain_capex": 1364.2203,
   "synergym_capex_reported": 1000.0,
-  "portugal_capex": 1157.5828,
+  "portugal_capex": 1279.4336,
   "vivagym_pt_budget_per_club": 1851.8519,
-  "cash_break_even_members_spain": 1669.8748,
+  "cash_break_even_members_spain": 1878.7121,
   "cash_break_even_reported": [
    1400.0,
    1500.0
-  ]
+  ],
+  "built_up_rate_spain": 0.0782,
+  "basic_fit_rate_spain": 0.087
  }
 }

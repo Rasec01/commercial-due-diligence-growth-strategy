@@ -12,7 +12,28 @@ def test_npv_irr_and_payback_by_hand():
 def test_group_club_by_hand():
     g = e.group_club()
     assert g["club_revenue"] == pytest.approx(1398.8e3 / 1617.5)
-    assert e.checks()["group_profit"] < e.checks()["mature_profit_reported"]
+
+
+def test_last_year_and_segment_costs_by_hand():
+    assert e.last_year("bf_es_revenue_h", "bf_es_revenue") == pytest.approx(175.5 - 84.0 + 101.1)
+    assert sum(e.region().values()) == pytest.approx(893.25 + 231 + 44.25)
+    r = e.region_club()
+    assert r["revenue"] * (1 - 0.048) - r["costs"] - r["country_overhead"] == pytest.approx(174.5e3 / 1168.5)
+
+
+def test_mature_club_has_the_reported_members():
+    c = e.checks()
+    assert c["mature_members"] == pytest.approx(c["mature_members_reported"], rel=0.01)
+
+
+def test_spain_uses_basic_fits_own_rate():
+    assert e.discount_rate("ES") == pytest.approx(0.087)
+    assert e.discount_rate("MX") > e.discount_rate("PT") > e.discount_rate("ES")
+
+
+def test_french_margin_costs():
+    k = e.club("ES")
+    assert 1 - k["costs"] * e.costs_at_french_margin() / k["revenue"] == pytest.approx(e.france()["margin"])
 
 
 def test_break_even_gives_zero_value():

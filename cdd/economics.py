@@ -22,55 +22,120 @@ def group_club():
     return {k: f[f"bf_{k}"]["value"] / n * 1000 for k in ("club_revenue", "personnel", "other_opex", "rent")}
 
 
-def relative(measure, country):
-    """Local level against the average of Basic-Fit's countries, weighted by clubs."""
+def last_year(stem, full_year=None):
+    """Twelve months to June 2026: 2025, less its first half, plus the first half of 2026."""
     f = d.facts()
-    w = {g: f[f"bf_clubs_{g}"]["value"] for g in ("be", "lu", "fr", "de", "es")}
-    w["nl"] = f["bf_clubs_owned"]["value"] - sum(w.values())
-    mean = sum(n * f[f"{measure}_{g}"]["value"] for g, n in w.items()) / sum(w.values())
+    return f[full_year or f"{stem}_2025"]["value"] - f[f"{stem}_h1_2025"]["value"] + f[f"{stem}_h1_2026"]["value"]
+
+
+def average_clubs(start, middle, end):
+    f = d.facts()
+    return (f[start]["value"] / 2 + f[middle]["value"] + f[end]["value"] / 2) / 2
+
+
+def region():
+    """Clubs in Basic-Fit's France, Spain and Germany segment, the one that contains Spain."""
+    return {g: average_clubs(f"bf_clubs_{g}_jun25", f"bf_clubs_{g}", f"bf_clubs_{g}_jun26") for g in ("fr", "es", "de")}
+
+
+def owned_clubs():
+    return average_clubs("bf_owned_jun25", "bf_owned_dec25", "bf_owned_jun26")
+
+
+def region_club():
+    """Average club in that segment. Its reported costs, less marketing and country overhead."""
+    f, n = d.facts(), sum(region().values())
+    revenue = last_year("bf_seg_revenue") / n * 1000
+    everything = revenue - last_year("bf_seg_ebitda") / n * 1000
+    country = (last_year("bf_overhead_h", "bf_overhead") - last_year("bf_corporate")) / owned_clubs() * 1000
+    return {"revenue": revenue, "costs": everything - revenue * f["bf_marketing"]["value"] / 100 - country,
+            "country_overhead": country}
+
+
+def relative(measure, country, weights=None):
+    """Local level against an average weighted by clubs: the whole group, or `weights`."""
+    f = d.facts()
+    if weights is None:
+        weights = {g: f[f"bf_clubs_{g}"]["value"] for g in ("be", "lu", "fr", "de", "es")}
+        weights["nl"] = f["bf_clubs_owned"]["value"] - sum(weights.values())
+    mean = sum(n * f[f"{measure}_{g}"]["value"] for g, n in weights.items()) / sum(weights.values())
     return f[f"{measure}_{country.lower()}"]["value"] / mean
 
 
+def club_costs(country):
+    """Segment costs moved to one country: gym pay for staff, half the price gap for the rest."""
+    g, w = group_club(), region()
+    staff_share = g["personnel"] / (g["personnel"] + g["other_opex"] + g["rent"])
+    total = region_club()["costs"]
+    prices = 1 + assumptions()["cost_pass_through"] * (relative("price_level", country, w) - 1)
+    return total * staff_share * relative("gym_pay", country, w), total * (1 - staff_share) * prices
+
+
+def mature_uplift():
+    """Extra revenue that takes the average Basic-Fit club to its reported mature profit.
+
+    A new club ramps up and then becomes a mature club, not an average one. Averages
+    already include young clubs, so using them with a ramp-up would count youth twice."""
+    g = group_club()
+    average = g["club_revenue"] - g["personnel"] - g["other_opex"] - g["rent"]
+    return (d.facts()["bf_mature_profit"]["value"] - average) / g["club_revenue"]
+
+
 def spain_yield():
-    """Realised revenue per member a month in Spain, from 2025 revenue and average clubs."""
-    f = d.facts()
-    clubs = (f["bf_clubs_es_2024"]["value"] + f["bf_clubs_es"]["value"]) / 2
-    return f["bf_es_revenue"]["value"] * 1e6 / clubs / f["bf_members_per_club"]["value"] / 12
+    """Revenue per member a month in Spain, twelve months to June 2026."""
+    revenue = last_year("bf_es_revenue_h", "bf_es_revenue") * 1e6
+    return revenue / region()["es"] / d.facts()["bf_members_per_club_h1_2026"]["value"] / 12
 
 
 def club(country):
-    f, a = d.facts(), assumptions()
+    """One club once it is mature."""
+    f, a, up = d.facts(), assumptions(), 1 + mature_uplift()
     if country == "MX":
         s = c.smart_fit_mexico()
         rate = d.fx("BRL", 2025)
-        revenue = s["eur_club_year"] / 1000
-        return {"members": s["members_per_club"], "yield": s["eur_member_month"], "revenue": revenue,
-                "costs": revenue * (1 - f["mx_sf_gross_margin"]["value"] / 100),
+        average = s["eur_club_year"] / 1000
+        return {"members": s["members_per_club"] * up, "yield": s["eur_member_month"], "revenue": average * up,
+                "costs": average * (1 - f["mx_sf_gross_margin"]["value"] / 100),
                 "marketing_share": f["sf_selling"]["value"] / 100,
-                "maintenance": revenue * f["sf_maintenance"]["value"] / 100,
+                "maintenance": average * f["sf_maintenance"]["value"] / 100,
                 "capex": f["sf_capex_gym"]["value"] * 1000 / rate}
-    g, t = group_club(), a["cost_pass_through"]
-    prices = 1 + t * (relative("price_level", country) - 1)
-    staff = g["personnel"] * relative("labour", country)
     y = spain_yield()
     if country == "PT":
         # Same price to the customer as in Spain, less Portugal's higher VAT.
         y *= (1 + f["es_vat"]["value"] / 100) / (1 + f["pt_vat"]["value"] / 100)
-    m = f["bf_members_per_club"]["value"]
-    share = a["fit_out_share"]
+    m = f["bf_members_per_club_h1_2026"]["value"] * up
+    share, t = a["fit_out_share"], a["cost_pass_through"]
     build = share * (1 + t * (relative("construction", country) - 1)) + (1 - share) * relative("machinery", country)
+    staff, other = club_costs(country)
     return {"members": m, "yield": y, "revenue": m * y * 12 / 1000,
-            "costs": staff + (g["other_opex"] + g["rent"]) * prices,
-            "staff": staff, "other": g["other_opex"] * prices, "rent": g["rent"] * prices,
+            "costs": staff + other, "staff": staff, "other": other,
             "marketing_share": f["bf_marketing"]["value"] / 100, "maintenance": f["bf_maintenance"]["value"],
-            "capex": f["bf_capex_new_club"]["value"] * 1000 * build}
+            "capex": f["bf_capex_h1_2026"]["value"] * 1000 * build}
 
 
-def discount_rate(country):
+def france():
+    """The same method applied to France, to compare margins."""
+    revenue = last_year("bf_fr_revenue_h", "bf_fr_revenue") / region()["fr"] * 1000 * (1 + mature_uplift())
+    costs = sum(club_costs("FR"))
+    return {"revenue": revenue, "costs": costs, "margin": 1 - costs / revenue}
+
+
+def costs_at_french_margin(country="ES"):
+    """How much higher costs must be for the country to earn France's margin."""
+    k = club(country)
+    return k["revenue"] * (1 - france()["margin"]) / k["costs"]
+
+
+def built_up_rate(country):
     f, a = d.facts(), assumptions()
     equity = (f["bund_10y"]["value"] + a["beta"] * f["erp"]["value"] + f[f"crp_{country.lower()}"]["value"]) / 100
     tax = f[f"tax_{country.lower()}"]["value"] / 100
     return a["equity_weight"] * equity + (1 - a["equity_weight"]) * a["debt_cost"] * (1 - tax)
+
+
+def discount_rate(country):
+    """Basic-Fit's own rate for Spain, plus the built-up gap between Spain and the country."""
+    return d.facts()["bf_wacc_es"]["value"] / 100 + built_up_rate(country) - built_up_rate("ES")
 
 
 def cash_flows(country, members=1.0, price=1.0, costs=1.0, capex=1.0, overhead=0.0, tax=None, years=None):
@@ -128,8 +193,8 @@ def summary(country):
 
 def overhead(country, clubs):
     """Country team per mature club."""
-    f, a = d.facts(), assumptions()
-    per_club = f["bf_overhead"]["value"] * 1000 / ((f["bf_clubs_2024"]["value"] + f["bf_clubs_owned"]["value"]) / 2)
+    a = assumptions()
+    per_club = last_year("bf_overhead_h", "bf_overhead") / owned_clubs() * 1000
     floor = 0 if country == "ES" else a["office_floor"]
     return per_club * a[f"office_{country.lower()}"] * max(clubs, floor)
 
@@ -152,33 +217,24 @@ def programme(country, clubs=100, rate=None, team_size=1.0, **shift):
 
 def checks():
     """The model against figures it was not built from."""
-    f, g = d.facts(), group_club()
-    costs = g["personnel"] + g["other_opex"] + g["rent"]
-    return {"group_profit": g["club_revenue"] - costs, "mature_profit_reported": f["bf_mature_profit"]["value"],
-            "group_margin": 1 - costs / g["club_revenue"],
-            "spain_margin": summary("ES")["margin"], "synergym_margin_reported": f["es_synergym_margin"]["value"] / 100,
-            "spain_capex": club("ES")["capex"], "synergym_capex_reported": f["es_synergym_capex"]["value"] * 1000,
-            "portugal_capex": club("PT")["capex"],
-            "vivagym_pt_budget_per_club": f["pt_vivagym_plan"]["value"] * 1000 / (100 - 46),
-            "cash_break_even_members_spain": club("ES")["costs"] * 1000 / club("ES")["yield"] / 12,
-            "cash_break_even_reported": [f["bf_breakeven_low"]["value"], f["bf_breakeven_high"]["value"]]}
-
-
-def mature_uplift():
-    """Extra revenue that lifts the average Basic-Fit club to its reported mature profit.
-
-    The base case uses all-club averages and then adds a ramp-up, so it counts young
-    clubs twice. This is the size of that caution."""
-    g = group_club()
-    average = g["club_revenue"] - g["personnel"] - g["other_opex"] - g["rent"]
-    return (d.facts()["bf_mature_profit"]["value"] - average) / g["club_revenue"]
+    f, es, pt, r = d.facts(), club("ES"), club("PT"), region_club()
+    return {"spain_margin": 1 - es["costs"] / es["revenue"], "france_margin": france()["margin"],
+            "region_average_margin": 1 - r["costs"] / r["revenue"],
+            "synergym_margin_reported": f["es_synergym_margin"]["value"] / 100,
+            "mature_members": es["members"], "mature_members_reported": f["bf_members_mature_club"]["value"],
+            "spain_capex": es["capex"], "synergym_capex_reported": f["es_synergym_capex"]["value"] * 1000,
+            "portugal_capex": pt["capex"], "vivagym_pt_budget_per_club": f["pt_vivagym_plan"]["value"] * 1000 / (100 - 46),
+            "cash_break_even_members_spain": es["costs"] * 1000 / es["yield"] / 12,
+            "cash_break_even_reported": [f["bf_breakeven_low"]["value"], f["bf_breakeven_high"]["value"]],
+            "built_up_rate_spain": built_up_rate("ES"), "basic_fit_rate_spain": f["bf_wacc_es"]["value"] / 100}
 
 
 def scenarios(country):
     f = d.facts()
-    up = 1 + mature_uplift()
-    cases = {"base": {}, "mature_club_revenue": {"members": up}, "members_10_fewer": {"members": 0.9},
+    cases = {"base": {}, "average_club_revenue": {"members": 1 / (1 + mature_uplift())}, "members_10_fewer": {"members": 0.9},
              "price_10_lower": {"price": 0.9}, "costs_10_higher": {"costs": 1.1}, "build_20_dearer": {"capex": 1.2}}
+    if country in ("ES", "PT"):
+        cases["costs_at_french_margin"] = {"costs": costs_at_french_margin()}
     if country == "PT":
         budget = f["pt_vivagym_plan"]["value"] * 1000 / (100 - 46)
         cases["build_at_vivagym_budget"] = {"capex": budget / club("PT")["capex"]}

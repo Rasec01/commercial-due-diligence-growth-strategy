@@ -26,9 +26,9 @@ def test_royalty_leaves_the_franchisee_with_93_percent():
 
 
 def test_bearable_royalty_brings_the_franchisee_to_zero():
-    x = n.franchise("MX")["highest_royalty_franchisee_can_bear"]
+    x = n.franchise("ES")["highest_royalty_franchisee_can_bear"]
     assert x < d.facts()["bf_royalty"]["value"] / 100
-    assert n.franchise("MX", royalty=x)["franchisee_npv"] == pytest.approx(0, abs=0.5)
+    assert n.franchise("ES", royalty=x)["franchisee_npv"] == pytest.approx(0, abs=0.5)
 
 
 def test_readme_matches_the_entry_model():

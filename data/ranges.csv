@@ -1,11 +1,13 @@
 lever,country,low,high,why
-members,ES,0.90,1.10,High end is Basic-Fit's mature clubs at 3200 members; low end mirrors it
+members,ES,0.90,1.10,Judgement around a mature club
 members,PT,0.85,1.10,Lower floor because VivaGym and Planet Fitness are both expanding
 members,MX,0.90,1.10,Same width as Spain
 price,ALL,0.95,1.05,Judgement
-costs,ALL,0.95,1.05,Judgement
-capex,ES,0.81,1.19,Synergym's EUR 1.0m to Basic-Fit's EUR 1.47m per new club in H1 2026
-capex,PT,0.86,1.60,EUR 1.0m to VivaGym's budget of about EUR 1.85m per new club
+costs,ES,0.95,1.18,High end gives Spain the same margin as France
+costs,PT,0.95,1.18,Same cost method as Spain so the same risk
+costs,MX,0.95,1.05,Judgement
+capex,ES,0.75,1.10,Synergym's EUR 1.0m to about EUR 1.5m
+capex,PT,0.80,1.45,EUR 1.0m to VivaGym's budget of about EUR 1.85m per new club
 capex,MX,0.80,1.20,Judgement; Smart Fit gives no Mexican figure
 own_members_lost,ES,0.00,0.10,Judgement; share of a new club's members who leave another Basic-Fit club
 team_size,ALL,0.50,1.50,Judgement

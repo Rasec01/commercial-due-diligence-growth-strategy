@@ -1,0 +1,31 @@
+{
+ "members_per_person_15_64": 0.1062,
+ "one_club_share": {
+  "Lisboa": 0.0685,
+  "Sintra": 0.0973,
+  "Vila Nova de Gaia": 0.1436,
+  "Porto": 0.1682,
+  "Loures": 0.1934,
+  "Cascais": 0.1939,
+  "Braga": 0.2111,
+  "Amadora": 0.2201,
+  "Almada": 0.2309,
+  "Seixal": 0.2322,
+  "Odivelas": 0.2391,
+  "Oeiras": 0.2545
+ },
+ "ten_clubs": {
+  "Lisbon": {
+   "municipalities": 10,
+   "aged_15_64": 1808961,
+   "members": 192090.9967,
+   "share_needed": 0.167
+  },
+  "Porto": {
+   "municipalities": 5,
+   "aged_15_64": 710554,
+   "members": 75452.719,
+   "share_needed": 0.4252
+  }
+ }
+}
