@@ -6,7 +6,7 @@ Independent student project from public information. Not commissioned by or conn
 
 ## Steps
 1. Sourced data and market size (done)
-2. Competitors and prices
+2. Competitors and prices (done)
 3. Club economics by country, with ramp-up
 4. Entry route: build, buy or franchise
 5. Sensitivities, including price elasticity as an assumed range
@@ -29,7 +29,16 @@ Independent student project from public information. Not commissioned by or conn
 - DENUE November 2026: `contenidos/masiva/denue/denue_00_71_csv.zip`, counted by state
 - Encuesta Intercensal 2025: `contenidos/programas/eic/2025/datosabiertos/conjunto_de_datos_eic2025_105_csv.zip`, nation and states
 
+## Price basis
+- Every price becomes a monthly figure: 13 payments a year for four-weekly plans, 52 for weekly ones, divided by 12. VAT comes off at 21% (Spain), 23% (Portugal) and 16% (Mexico). Joining and annual fees are left out.
+- Pesos convert at the November 2026 average. Smart Fit's reais convert at the January to September 2026 average.
+- Campaign prices are marked `promo` and not used in comparisons.
+- Smart Fit's page doesn't say whether VAT is included. The model assumes it is.
+- Grade C prices are the lowest found by third parties at some clubs, not national prices.
+
 ## Known limits
+- Basic-Fit's own page moved Spanish prices from 24.99, 29.99 and 34.99 to 25.99, 32.99 and 35.99 in December 2026. Its 2025 revenue per member is from before that rise.
+- Fitness UP's site says both "more than 50" and "more than 70" gyms, and counts some that haven't opened.
 - DENUE lists 329 Smart Fit gyms; the company reports 465. The register misses gyms, so it can't be used as a full competitor map.
 - No reliable price elasticity for gym memberships was found. It will be an assumption tested over a range.
 - Mexico's members: a 2024 trade survey gives 7.2m, but its scaling isn't published. INEGI's 2025 sports survey (4,235 people aged 12+) gives 10.2% exercising mainly in a private club or gym, 11.2m people, 95% range 9.0% to 11.4%. That counts users, not paying members, and includes sports clubs, so it is the upper end.

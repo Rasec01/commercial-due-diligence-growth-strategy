@@ -22,3 +22,22 @@ es_members_chain_centre,ES,members_per_chain_centre,2715,members,2025,B,España 
 es_fee,ES,revenue_per_member_month,38.2,EUR,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 22
 mx_members_mf,MX,members,7.2,m,2024,B,Mercado Fitness Radiografia Mexico 2024,https://mercadofitness.com/pdf/radiografia-mexico-2024-mercado-fitness.pdf,460-gym online survey scaled to 20642 gyms - scaling not published
 mx_fee_median,MX,fee_month_mxn,800,MXN,2024,B,Mercado Fitness Radiografia Mexico 2024,https://mercadofitness.com/pdf/radiografia-mexico-2024-mercado-fitness.pdf,Median monthly fee
+mx_sf_rev_9m26,MX,smartfit_revenue_brl,1378.9,BRL m,2026-01/2026-09,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Net revenue by region
+mx_sf_own_clubs_4q25,MX,smartfit_own_gyms,435,clubs,4Q25,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Own gyms by region
+mx_sf_own_members_4q25,MX,smartfit_own_members,1007,k,4Q25,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Members in own gyms by region
+mx_sf_own_clubs_1q26,MX,smartfit_own_gyms,439,clubs,1Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Own gyms by region
+mx_sf_own_members_1q26,MX,smartfit_own_members,1103,k,1Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Members in own gyms by region
+mx_sf_own_clubs_2q26,MX,smartfit_own_gyms,452,clubs,2Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Own gyms by region
+mx_sf_own_members_2q26,MX,smartfit_own_members,1156,k,2Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Members in own gyms by region
+mx_sf_own_clubs_3q26,MX,smartfit_own_gyms,458,clubs,3Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Own gyms by region
+mx_sf_own_members_3q26,MX,smartfit_own_members,1173,k,3Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Members in own gyms by region
+mx_sf_members_all,MX,smartfit_members_all,1276,k,2026-09-30,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Regional total with franchises
+mx_sf_gross_margin,MX,smartfit_cash_gross_margin,43.4,%,3Q26,A,Smart Fit 3Q26 results,https://filemanager-cdn.mziq.com/published/757d3905-6a2d-496a-bbb0-32ddd17de6a0/17930d45-d74a-45bd-87e6-79fa10b347a6,Before pre-operating costs
+mx_gyms_mf,MX,clubs,20642,clubs,2024,B,Mercado Fitness Radiografia Mexico 2024,https://mercadofitness.com/pdf/radiografia-mexico-2024-mercado-fitness.pdf,Gyms with an online presence
+es_clubs,ES,clubs,5806,clubs,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 11
+es_vat,ES,vat,21,%,2026,B,EU VAT rates table,https://eurocompta.eu/guides/eu-vat-rates/,Standard rate
+pt_vat,PT,vat,23,%,2026,B,Portuguese VAT code (via euroref),https://euroref.dev/pt/vat,Standard rate - mainland
+mx_vat,MX,vat,16,%,2026,B,Mexican VAT guide citing SAT,https://trykintsugi.com/es-419/sales-tax-guides/latam/mexico,Standard rate - 8% in border zones
+es_min_wage,ES,min_wage_month,1425,EUR,2026-S2,A,Eurostat earn_mw_cur,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?geo=ES&geo=PT&currency=EUR&sinceTimePeriod=2025-S2,Spread over 12 payments
+pt_min_wage,PT,min_wage_month,1073,EUR,2026-S2,A,Eurostat earn_mw_cur,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?geo=ES&geo=PT&currency=EUR&sinceTimePeriod=2025-S2,Spread over 12 payments
+mx_min_wage,MX,min_wage_month,9582.47,MXN,2026,B,CONASAMI (via EY),https://www.ey.com/es_mx/technical/tax/boletines-fiscales/incremento-salarios-minimos-2026,General zone

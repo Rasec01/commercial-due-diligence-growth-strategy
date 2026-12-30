@@ -1,0 +1,18 @@
+country,chain,plan,tier,price,currency,periods_per_year,lock_in,promo,checked,grade,url
+ES,Basic-Fit,Comfort,entry,25.99,EUR,13,12 months,0,2026-12-30,A,https://www.basic-fit.com/es-es/home
+ES,Basic-Fit,Premium,middle,32.99,EUR,13,12 months,0,2026-12-30,A,https://www.basic-fit.com/es-es/home
+ES,Basic-Fit,Ultimate,top,35.99,EUR,13,12 months,0,2026-12-30,A,https://www.basic-fit.com/es-es/home
+ES,Basic-Fit,Comfort Flex,no_lock_in,30.98,EUR,13,none,0,2026-12-30,A,https://www.basic-fit.com/es-es/home
+ES,VivaGym,One (lowest club),entry,29.90,EUR,12,none,0,2026-08-17,C,https://misclub.es/basic-fit-vivagym-synergym-fitness-park-cual-elegir
+ES,Synergym,Club Unlimited (lowest club),entry,24.99,EUR,12,none,0,2026-07-16,C,https://misclub.es/basic-fit-vivagym-synergym-fitness-park-cual-elegir
+ES,Fitness Park,12-month plan,entry,27.00,EUR,13,12 months,0,2026-08-17,C,https://misclub.es/basic-fit-vivagym-synergym-fitness-park-cual-elegir
+PT,VivaGym,ONE,entry,30.90,EUR,12,none,0,2026-12-30,A,https://www.vivagym.com/pt-pt/
+PT,VivaGym,FLEX,middle,34.90,EUR,12,none,0,2026-12-30,A,https://www.vivagym.com/pt-pt/
+PT,VivaGym,PRIME,top,37.90,EUR,12,none,0,2026-12-30,A,https://www.vivagym.com/pt-pt/
+PT,Fitness UP,Full hours,entry,8.80,EUR,52,12 months,0,2026-12-16,C,https://lisbohemian.com/gyms-lisbon/
+PT,Be-Fit,Base,entry,19.99,EUR,12,none,0,2026-08-24,C,https://www.befit.pt/pt/guides/ginasio-be-fit-em-portugal-precos-opinioes-e-alternativas
+PT,Solinca Light,Campaign price,entry,2.99,EUR,52,unclear,1,2026-08-24,C,https://www.befit.pt/pt/guides/ginasio-be-fit-em-portugal-precos-opinioes-e-alternativas
+MX,Smart Fit,Fit,entry,299,MXN,12,12 months,0,2026-12-30,A,https://www.smartfit.com.mx/planes
+MX,Smart Fit,Smart,no_lock_in,399,MXN,12,none,0,2026-12-30,A,https://www.smartfit.com.mx/planes
+MX,Smart Fit,Black,top,599,MXN,12,12 months,0,2026-12-30,A,https://www.smartfit.com.mx/planes
+MX,Planet Fitness,Classic,entry,279,MXN,12,unclear,0,2026-04-22,C,https://connectgyms.com/blog/como-competir-con-smart-fit-gimnasio-independiente

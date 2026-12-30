@@ -1,0 +1,283 @@
+{
+ "prices": [
+  {
+   "country": "ES",
+   "chain": "Basic-Fit",
+   "plan": "Comfort",
+   "tier": "entry",
+   "month_local": 28.1558,
+   "month_eur": 28.1558,
+   "net_eur": 23.2693,
+   "share_min_wage": 0.0198,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "ES",
+   "chain": "Basic-Fit",
+   "plan": "Premium",
+   "tier": "middle",
+   "month_local": 35.7392,
+   "month_eur": 35.7392,
+   "net_eur": 29.5365,
+   "share_min_wage": 0.0251,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "ES",
+   "chain": "Basic-Fit",
+   "plan": "Ultimate",
+   "tier": "top",
+   "month_local": 38.9892,
+   "month_eur": 38.9892,
+   "net_eur": 32.2225,
+   "share_min_wage": 0.0274,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "ES",
+   "chain": "Basic-Fit",
+   "plan": "Comfort Flex",
+   "tier": "no_lock_in",
+   "month_local": 33.5617,
+   "month_eur": 33.5617,
+   "net_eur": 27.7369,
+   "share_min_wage": 0.0236,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "ES",
+   "chain": "VivaGym",
+   "plan": "One (lowest club)",
+   "tier": "entry",
+   "month_local": 29.9,
+   "month_eur": 29.9,
+   "net_eur": 24.7107,
+   "share_min_wage": 0.021,
+   "promo": false,
+   "grade": "C"
+  },
+  {
+   "country": "ES",
+   "chain": "Synergym",
+   "plan": "Club Unlimited (lowest club)",
+   "tier": "entry",
+   "month_local": 24.99,
+   "month_eur": 24.99,
+   "net_eur": 20.6529,
+   "share_min_wage": 0.0175,
+   "promo": false,
+   "grade": "C"
+  },
+  {
+   "country": "ES",
+   "chain": "Fitness Park",
+   "plan": "12-month plan",
+   "tier": "entry",
+   "month_local": 29.25,
+   "month_eur": 29.25,
+   "net_eur": 24.1736,
+   "share_min_wage": 0.0205,
+   "promo": false,
+   "grade": "C"
+  },
+  {
+   "country": "PT",
+   "chain": "VivaGym",
+   "plan": "ONE",
+   "tier": "entry",
+   "month_local": 30.9,
+   "month_eur": 30.9,
+   "net_eur": 25.122,
+   "share_min_wage": 0.0288,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "PT",
+   "chain": "VivaGym",
+   "plan": "FLEX",
+   "tier": "middle",
+   "month_local": 34.9,
+   "month_eur": 34.9,
+   "net_eur": 28.374,
+   "share_min_wage": 0.0325,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "PT",
+   "chain": "VivaGym",
+   "plan": "PRIME",
+   "tier": "top",
+   "month_local": 37.9,
+   "month_eur": 37.9,
+   "net_eur": 30.813,
+   "share_min_wage": 0.0353,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "PT",
+   "chain": "Fitness UP",
+   "plan": "Full hours",
+   "tier": "entry",
+   "month_local": 38.1333,
+   "month_eur": 38.1333,
+   "net_eur": 31.0027,
+   "share_min_wage": 0.0355,
+   "promo": false,
+   "grade": "C"
+  },
+  {
+   "country": "PT",
+   "chain": "Be-Fit",
+   "plan": "Base",
+   "tier": "entry",
+   "month_local": 19.99,
+   "month_eur": 19.99,
+   "net_eur": 16.252,
+   "share_min_wage": 0.0186,
+   "promo": false,
+   "grade": "C"
+  },
+  {
+   "country": "PT",
+   "chain": "Solinca Light",
+   "plan": "Campaign price",
+   "tier": "entry",
+   "month_local": 12.9567,
+   "month_eur": 12.9567,
+   "net_eur": 10.5339,
+   "share_min_wage": 0.0121,
+   "promo": true,
+   "grade": "C"
+  },
+  {
+   "country": "MX",
+   "chain": "Smart Fit",
+   "plan": "Fit",
+   "tier": "entry",
+   "month_local": 299.0,
+   "month_eur": 14.2962,
+   "net_eur": 12.3243,
+   "share_min_wage": 0.0312,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "MX",
+   "chain": "Smart Fit",
+   "plan": "Smart",
+   "tier": "no_lock_in",
+   "month_local": 399.0,
+   "month_eur": 19.0775,
+   "net_eur": 16.4461,
+   "share_min_wage": 0.0416,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "MX",
+   "chain": "Smart Fit",
+   "plan": "Black",
+   "tier": "top",
+   "month_local": 599.0,
+   "month_eur": 28.6401,
+   "net_eur": 24.6898,
+   "share_min_wage": 0.0625,
+   "promo": false,
+   "grade": "A"
+  },
+  {
+   "country": "MX",
+   "chain": "Planet Fitness",
+   "plan": "Classic",
+   "tier": "entry",
+   "month_local": 279.0,
+   "month_eur": 13.3399,
+   "net_eur": 11.4999,
+   "share_min_wage": 0.0291,
+   "promo": false,
+   "grade": "C"
+  }
+ ],
+ "shares": {
+  "ES": {
+   "VivaGym": {
+    "clubs": 234,
+    "share": 0.0403
+   },
+   "Basic-Fit": {
+    "clubs": 230,
+    "share": 0.0396
+   },
+   "Synergym": {
+    "clubs": 160,
+    "share": 0.0276
+   },
+   "Fitness Park": {
+    "clubs": 79,
+    "share": 0.0136
+   },
+   "VivaGym + Synergym": {
+    "clubs": 394,
+    "share": 0.0679
+   }
+  },
+  "PT": {
+   "Fitness UP": {
+    "clubs": 70,
+    "share": 0.0546
+   },
+   "VivaGym": {
+    "clubs": 42,
+    "share": 0.0328
+   },
+   "Solinca": {
+    "clubs": 35,
+    "share": 0.0273
+   }
+  },
+  "MX": {
+   "Smart Fit": {
+    "clubs": 494,
+    "share": 0.0239
+   },
+   "Anytime Fitness": {
+    "clubs": 117,
+    "share": 0.0057
+   },
+   "Planet Fitness": {
+    "clubs": 50,
+    "share": 0.0024
+   },
+   "Sports World": {
+    "clubs": 50,
+    "share": 0.0024
+   }
+  }
+ },
+ "basic_fit_abroad": {
+  "spanish_price_eur": 28.1558,
+  "vs_vivagym_pt": -0.0888,
+  "spanish_price_mxn": 588.8708,
+  "vs_smartfit_fit": 1.9695,
+  "vs_smartfit_black": -0.0169
+ },
+ "smart_fit_mexico": {
+  "eur_member_month": 22.9562,
+  "eur_club_year": 689766.1788,
+  "members_per_club": 2503.9252,
+  "share_of_members_high": 0.1772,
+  "share_of_members_low": 0.1141
+ },
+ "basic_fit_group": {
+  "eur_member_month": 24.91,
+  "eur_club_year": 867465.84,
+  "members_per_club": 2902.0
+ }
+}

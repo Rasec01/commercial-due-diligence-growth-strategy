@@ -10,6 +10,7 @@ AGES = ["TOTAL"] + [f"Y{i}" for i in range(15, 65)]
 QUERIES = {
     "eurostat_sbs_r9313.json": ("sbs_ovw_act", {"geo": ["ES", "PT"], "nace_r2": "R9313", "indic_sbs": "NETTUR_MEUR", "sinceTimePeriod": 2021}),
     "eurostat_fx.json": ("ert_bil_eur_a", {"currency": ["MXN", "BRL", "USD"], "statinfo": "AVG", "unit": "NAC", "sinceTimePeriod": 2022}),
+    "eurostat_fx_monthly.json": ("ert_bil_eur_m", {"currency": ["MXN", "BRL"], "statinfo": "AVG", "unit": "NAC", "sinceTimePeriod": "2026-01"}),
     "eurostat_pop.json": ("demo_pjan", {"geo": ["ES", "PT"], "sex": "T", "age": AGES, "time": [2024, 2025]}),
 }
 
