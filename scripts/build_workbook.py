@@ -168,10 +168,10 @@ off, mem = market.official(), market.members()
 for g in G:
     add(f"mkt_{g}", f"Official gym revenue, {NAME[g]}", off[g]["revenue_eur_m"], "EUR m", str(off[g]["year"]), "Eurostat sbs_ovw_act (A)" if g != "MX" else "INEGI Economic Census 2024 (A)", "Mexico converted at the 2023 average rate" if g == "MX" else "NACE R93.13 net turnover")
 for g in G:
-    add(f"mem_{g}", f"Members, {NAME[g]}", mem[g][0], "m", "2025" if g == "ES" else "2024", {"ES": "España Activa / Deloitte (B)", "PT": "Portugal Activo (B)", "MX": "Mercado Fitness (B)"}[g], {"ES": "", "PT": "", "MX": "INEGI counts 11.2m users of private clubs and gyms"}[g], "0.00")
+    add(f"mem_{g}", f"Members, {NAME[g]}", mem[g][0], "m", "2024" if g == "MX" else "2025", {"ES": "España Activa / Deloitte (B)", "PT": "Portugal Activo (B)", "MX": "Mercado Fitness (B)"}[g], {"ES": "", "PT": "", "MX": "INEGI counts 11.2m users of private clubs and gyms"}[g], "0.00")
 fact("bf_members_per_club", "Members per club, group, 2025")
 fact("bf_yield", "Revenue per member a month, group, 2025")
-fact("pt_member_growth", "Portugal, growth in members in 2024", True)
+fact("pt_member_growth", "Portugal, growth in members in 2025", True)
 add("vg_plan", "VivaGym's planned new clubs in Portugal by 2030", 54, "clubs", "2026-2030", "VivaGym via Jornal Económico (B)", F["pt_vivagym_plan"]["url"])
 inputs.freeze_panes = "B4"
 R = ref
@@ -364,11 +364,11 @@ line(mkt, mr, 8, "share", "Share of today's market", same(lambda g: f"={COL[g]}7
 put(mkt, "A10", "Room in Portugal", bold=True, fill=SOFT)
 put(mkt, "A11", "Members needed by the programme and VivaGym's plan, thousand")
 put(mkt, "D11", f"=({NC}+{R['vg_plan']})*{C['members', 'PT']}/1000", K)
-put(mkt, "A12", "Share of 2024 members")
+put(mkt, "A12", "Share of 2025 members")
 put(mkt, "D12", f"=D11/(D6*1000)", P)
 put(mkt, "A13", "Yearly growth needed over four years")
 put(mkt, "D13", "=(1+D12)^(1/4)-1", P)
-put(mkt, "A14", "Growth in 2024")
+put(mkt, "A14", "Growth in 2025")
 put(mkt, "D14", "=" + R["pt_member_growth"], P)
 
 # ---------- summary
@@ -400,7 +400,7 @@ rows_ = [(f"{NAME[g]}: {t}", f, v) for g in G for t, f, v in (("revenue per club
          ("shortcut formula equals the yearly cash flows", "=" + prog(g), e.programme(g, 30)))]
 rows_ += [(f"{NAME[g]}: highest price worth paying", "='Entry route'!" + er["max", g], entry.buy(g)["ceiling"]) for g in EU]
 rows_ += [("Spain at France's margin, EUR million", "=Summary!$C$14", e.scenarios("ES")["costs_at_french_margin"]["programme_30"]), ("Spain: members low case", "=Sensitivities!$B$5", sensitivity.one_at_a_time("ES")["members"]["low"]),
-          ("Portugal: price up 10%, elasticity -2", "=Sensitivities!$D$23", sensitivity.price_change("PT", 0.1)["-2.0"]), ("Portugal: share of members needed", "=Market!$D$12", entry.portugal_room()["share_of_2024_members"])]
+          ("Portugal: price up 10%, elasticity -2", "=Sensitivities!$D$23", sensitivity.price_change("PT", 0.1)["-2.0"]), ("Portugal: share of members needed", "=Market!$D$12", entry.portugal_room()["share_of_2025_members"])]
 rows_ += [(f"{NAME[g]}: change in {t} that brings value to zero", f"=Sensitivities!${col}${r}", sensitivity.break_even(g)[k] - 1) for g, col in zip(G, "BDF") for r, t, k in ((12, "members", "members"), (13, "club costs", "costs"), (14, "build cost", "capex"))]
 for i, (t, f, v) in enumerate(rows_, 8):
     put(checks, f"A{i}", t)

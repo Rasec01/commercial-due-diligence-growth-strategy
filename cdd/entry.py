@@ -77,8 +77,8 @@ def portugal_room(own=30, years=4):
     rivals = 100 - 46  # VivaGym's stated plan
     growth = f["pt_member_growth"]["value"] / 100
     need = (own + rivals) * per_club
-    return {"members_needed_k": need, "share_of_2024_members": need / m,
-            "growth_needed": (1 + need / m) ** (1 / years) - 1, "growth_2024": growth}
+    return {"members_needed_k": need, "share_of_2025_members": need / m,
+            "growth_needed": (1 + need / m) ** (1 / years) - 1, "growth_2025": growth}
 
 
 def summary():

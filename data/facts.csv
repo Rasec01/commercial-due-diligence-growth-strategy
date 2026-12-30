@@ -8,9 +8,9 @@ bf_breakeven_low,GROUP,breakeven_members,1400,members,2026,A,Basic-Fit Capital M
 bf_breakeven_high,GROUP,breakeven_members,1500,members,2026,A,Basic-Fit Capital Markets Day 2026,https://downloads.ctfassets.net/n2vcrsstbkc9/2mnYyBdUZWb4nMvljAksZj/d18f47060741fe619a5076c7d8f6e4a7/CapitalMarketsDay_2026_BFIT.pdf,Slides 29-30
 es_market_dbk,ES,market_revenue,1650,EUR m,2025,B,Informa DBK (via Bizkaia Kirolbidepro),https://www.bizkaia.eus/es/kirolbidepro/publicacion-detalle/-/asset_publisher/hAfe1q5ipej5/content/espainiako-gimnasioen-merkatuak-10eko-fakturazio-hazkundearekin-itxi-du-2025.-urtea/880303,Provisional 2025
 es_market_dbk_2024,ES,market_revenue,1500,EUR m,2024,B,Informa DBK (via Emprendedores),https://emprendedores.es/franquicias/analisis-sectoriales/gimnasios-oportunidades-en-franquicia-2026/,2024 estimate
-pt_members,PT,members,0.78013,m,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
+pt_members,PT,members,0.85173,m,2025,B,Portugal Activo Barometro 2025 (association magazine),https://portugalactivo.pt/wp-content/uploads/2026/09/06_AF_Revista_PA_24_compressed.pdf,Figures quoted by the association
 pt_market_pa,PT,market_revenue,345.073951,EUR m,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
-pt_clubs,PT,clubs,1282,clubs,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
+pt_clubs,PT,clubs,1366,clubs,2025,B,Portugal Activo Barometro 2025 (association magazine),https://portugalactivo.pt/wp-content/uploads/2026/09/06_AF_Revista_PA_24_compressed.pdf,Figures quoted by the association
 mx_market_report,MX,market_revenue_usd,219.32,USD m,2025,C,Informes de Expertos,https://www.informesdeexpertos.com/informes/mercado-de-gimnasios-en-mexico,Headline estimate
 mx_smartfit_revenue,MX,smartfit_revenue_brl,1554.1,BRL m,2025,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Net revenue by region
 mx_smartfit_members_own,MX,smartfit_members_own,1.007,m,2025-12-31,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Members in own gyms
@@ -101,7 +101,7 @@ labour_be,BE,labour_cost_hour,48.2,EUR,2024,A,Eurostat lc_lci_lev,https://ec.eur
 bund_10y,DE,risk_free,3.293,%,2026-11,A,Eurostat irt_lt_mcby_m,https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m,German ten-year yield
 bf_royalty,GROUP,franchise_royalty,7,% of revenue,2026,A,Basic-Fit Capital Markets Day 2026,https://downloads.ctfassets.net/n2vcrsstbkc9/2mnYyBdUZWb4nMvljAksZj/d18f47060741fe619a5076c7d8f6e4a7/CapitalMarketsDay_2026_BFIT.pdf,Slide 94; may start lower
 sf_royalty,MX,smartfit_royalty,7,% of revenue,2026,C,Franchise directory,https://feherandfeher.com/smart-fit/,Plus 3% for advertising
-pt_member_growth,PT,member_growth,10.1,% a year,2024,C,Barometro 2024 (via MySelf),https://www.myselfstudio.pt/blog/fitness-em-portugal-dados-2026,Computed: 780130 members in 2024 against 708568 in 2023
+pt_member_growth,PT,member_growth,9.2,% a year,2025,B,Portugal Activo Barometros 2024 and 2025,https://portugalactivo.pt/wp-content/uploads/2025/05/05_Barometro_2024.pdf,Computed: 851730 members in 2025 against 780130 in 2024
 pt_befit_members,PT,befit_members,80000,members,2026,A,Planet Fitness via HCM,https://www.healthclubmanagement.co.uk/health-club-management-news/Planet-Fitness-buys-Portugals-Be-Fit-for-1025m/363939,Approximate
 bf_capex_h1_2026,GROUP,capex_per_new_club,1.47,EUR m,H1 2026,A,Basic-Fit half-year report 2026,https://corporate.basic-fit.com/docs/Half-Year%20Report%202026%20BFIT.pdf?a=4HLSkQoddBUzvrHS1o78ai,Per newly built club - was 1.38 in H1 2025
 bf_members_per_club_q3_2026,GROUP,members_per_club,3035,members,Q3 2026,B,Basic-Fit Q3 2026 call (transcript),https://stockanalysis.com/quote/ams/BFIT/transcripts/654782-q3-2026-tu/,Up 6% on a year earlier

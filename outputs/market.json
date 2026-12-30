@@ -28,8 +28,8 @@
    7.053
   ],
   "PT": [
-   0.78013,
-   0.78013
+   0.85173,
+   0.85173
   ],
   "MX": [
    7.2,
@@ -48,8 +48,8 @@
    "members_needed_m": 0.2902,
    "revenue_needed_eur_m": 86.746584,
    "share_of_revenue": 0.2411972306409009,
-   "share_of_members_low": 0.37198928383730917,
-   "share_of_members_high": 0.37198928383730917
+   "share_of_members_low": 0.3407183027485236,
+   "share_of_members_high": 0.3407183027485236
   },
   "MX": {
    "members_needed_m": 0.2902,
@@ -77,7 +77,7 @@
   "pt_official_2024": 359.65,
   "pt_industry_2024": 345.073951,
   "pt_gap": 0.042240363138856374,
-  "pt_penetration": 0.06850924659236467,
+  "pt_penetration": 0.0747969961418158,
   "mx_census_2023": 1358.2856696032945,
   "mx_report_2025": 194.08849557522126,
   "mx_smartfit_2025": 246.4009386098427,

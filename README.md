@@ -15,7 +15,7 @@ Spain, Portugal or Mexico? A market-entry study built on official statistics and
 | Gym revenue, official | €1,254m (2024) | €360m (2024) | €1,358m (2023) |
 | Per adult aged 15-64 | €39 | €50 | €15 |
 | Growth, latest year | 13% | 15% | n/a |
-| Members | 7.1m | 0.78m | 7.2m (trade survey); 11.2m people use a private club or gym (INEGI) |
+| Members | 7.1m | 0.85m | 7.2m (trade survey); 11.2m people use a private club or gym (INEGI) |
 | Share of today's revenue that 100 mature clubs need | 7% | 24% | 6% |
 
 The last row uses Basic-Fit's group averages (2,902 members per club, €24.91 a month) in every country, so it compares market size only. It says nothing about price or cost.
@@ -84,20 +84,20 @@ What chains have sold for, per club:
 - **This depends on how long a club lasts.** Over 30 years instead of 15, the most worth paying rises to €1.88m in Spain and €2.57m in Portugal. That covers most deals, but not Be-Fit's price. Building would gain from a longer life too.
 - **In Mexico, franchising makes money for Basic-Fit and building does not.** Buying a chain was not tested. It works for franchisees only if they match Smart Fit's clubs.
 - **Franchising in Spain doesn't pay franchisees enough.** They can afford a royalty of about 5.9%, not 7%.
-- **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 269,000 members, 35% of the 2024 total. Membership would have to grow 8% a year for four years. It grew 10% in 2024.
+- **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 269,000 members, 32% of the 2025 total. Membership would have to grow 7% a year for four years. It grew 9% in 2025.
 
 ## Where the first 10 clubs could go
 
-**Around Lisbon.** It holds 9 of Portugal's 12 largest municipalities. At the national rate of gym membership, 10 clubs would need 17% of the members there today, against 43% around Porto.
+**Around Lisbon.** It holds 9 of Portugal's 12 largest municipalities. At the national rate of gym membership, 10 clubs would need 15% of the members there today, against 39% around Porto.
 
 | Municipality | People aged 15 to 64 | Share of local gym members one club needs |
 |---|---|---|
-| Lisboa | 441,000 | 7% |
-| Sintra | 310,000 | 10% |
-| Vila Nova de Gaia | 210,000 | 14% |
-| Porto | 180,000 | 17% |
-| Loures | 156,000 | 19% |
-| Cascais | 156,000 | 19% |
+| Lisboa | 441,000 | 6% |
+| Sintra | 310,000 | 9% |
+| Vila Nova de Gaia | 210,000 | 13% |
+| Porto | 180,000 | 15% |
+| Loures | 156,000 | 18% |
+| Cascais | 156,000 | 18% |
 
 Local membership isn't published, so every place gets the national rate. Rivals' clubs and commuters are not counted, so this is a starting list and not a site plan.
 
@@ -140,4 +140,6 @@ python scripts/fetch_eurostat.py   # refresh Eurostat inputs
 pip install openpyxl && python scripts/build_workbook.py model.xlsx   # Excel version with live formulas
 ```
 
-Independent student project. Not connected with Basic-Fit. Not investment advice.
+The code is under the [MIT licence](LICENSE). The data keep their publishers' terms: Eurostat, INE, INEGI and the companies and associations named in `data/`.
+
+Independent student project by Cesar A. Gonzalez. Not connected with Basic-Fit. Not investment advice.

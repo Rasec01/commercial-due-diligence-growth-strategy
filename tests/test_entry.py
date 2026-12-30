@@ -41,4 +41,4 @@ def test_readme_matches_the_entry_model():
         f = n.franchise(g, 30)
         assert f"{f['franchisee_irr']:.1%} vs {f['discount_rate']:.1%}" in text
     r = n.portugal_room()
-    assert f"{r['share_of_2024_members']:.0%} of the 2024 total" in text
+    assert f"{r['share_of_2025_members']:.0%} of the 2025 total" in text

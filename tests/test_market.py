@@ -34,7 +34,7 @@ def test_mexico_report_is_smaller_than_one_operator():
 def test_absorption_by_hand():
     a = m.absorption()
     assert a["PT"]["revenue_needed_eur_m"] == pytest.approx(100 * 2902 * 24.91 * 12 / 1e6)
-    assert a["PT"]["share_of_members_low"] == pytest.approx(0.2902 / 0.78013)
+    assert a["PT"]["share_of_members_low"] == pytest.approx(0.2902 / 0.85173)
     assert a["PT"]["share_of_revenue"] > 3 * a["ES"]["share_of_revenue"]
 
 

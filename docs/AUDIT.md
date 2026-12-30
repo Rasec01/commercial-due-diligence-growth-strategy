@@ -1,6 +1,6 @@
-# Audit before the final step
+# Audit
 
-Done on 30 December 2026. Every input behind the club model was traced to its source, the cash flows were rebuilt separately, and each earlier conclusion was tested again.
+Done on 30 December 2026 in two rounds. The first came before the final step: the club model's main inputs went back to their sources, the cash flows were rebuilt separately and each earlier conclusion was tested again. The second came before publication and is at the end of this note.
 
 **The arithmetic was right: the separate rebuild matched.** Several inputs and three conclusions were not good enough and have changed.
 
@@ -40,3 +40,18 @@ Done on 30 December 2026. Every input behind the club model was traced to its so
 **Spain's club margin is the biggest unknown.** The model puts a mature Spanish club at 41%. The same method puts France at 31%. Basic-Fit's annual report says mature clubs in the two countries have similar margins. Synergym, a Spanish low-cost chain, reports more than 40%. If Spain really earns France's margin, 30 new clubs lose €13m. Basic-Fit knows this number, and it should be checked before any money is spent.
 
 The model's cost break-even in Spain is 1,879 members. Basic-Fit quotes 1,400 to 1,500 for its clubs. That suggests costs here may be too high rather than too low, so the evidence points both ways.
+
+## Second round, before publication
+
+Checked again at source: 38 Eurostat figures, the Basic-Fit and Smart Fit figures behind the club model, and Portugal's membership. All matched what is in `data/`. Mexico's cash flows were rebuilt separately too, with the same result.
+
+Not checked again: the country risk premiums, corporate tax rates, and the club counts and prices of smaller chains.
+
+| Finding | Before | Now |
+|---|---|---|
+| Portugal's membership was from 2024, and a 2025 count had come out | 780,130 members, up 10.1% | 851,730 members, up 9.2% |
+| Room for 30 clubs and VivaGym's plan | 35% of members, 8% growth a year | 32% of members, 7% growth a year |
+| Ten clubs around Lisbon, share of local members | 17% | 15% |
+| Ten clubs around Porto, share of local members | 43% | 39% |
+
+No recommendation changed. Club values don't use Portugal's membership.

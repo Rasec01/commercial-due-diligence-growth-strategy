@@ -21,7 +21,7 @@ Independent student project from public information. Not commissioned by or conn
 - Spain and Portugal: enterprises whose main activity is NACE R93.13 (fitness facilities), net turnover, 2024. Municipal centres and clubs classed elsewhere are outside.
 - Mexico: SCIAN 713943, private fitness centres, revenue from goods and services, 2023. The class also covers private courts and pools, so it overstates gyms.
 - Mexico's population is INEGI's 2025 survey (private dwellings); its revenue is 2023, so spend per adult is slightly understated by the year gap.
-- Portugal's population was revised up in 2026. On the new base, penetration is 6.9%, not the 7.6% the industry reports.
+- Portugal's population was revised up in 2026. On the new base, penetration in 2025 is 7.5%, not the 8.2% the industry reports.
 
 ## INEGI files
 - MOPRADEF 2025: `contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2025_csv.zip`, summed by design stratum
@@ -56,13 +56,13 @@ Independent student project from public information. Not commissioned by or conn
 - **Franchising**: Basic-Fit's stated 7% royalty, less a support team at a quarter of a stand-alone one (judgement). Entry fees, the local marketing charge and the franchisee's own head office are left out, so real franchisee returns would be lower.
 - **Synergym's price isn't public.** The range is 2Playbook's estimate, about 8 to 11 times 2025 EBITDA.
 - **Be-Fit's profit isn't public**, so its price can't be shown as a multiple. The price may include property or growth sites that weren't disclosed.
-- **Growth in Portugal** is computed from two yearly totals read through a secondary source.
+- **Growth in Portugal** is computed from Portugal Activo's 2024 and 2025 member totals. The four years to fill new clubs are counted from the 2025 total.
 - Smart Fit's Mexican franchise terms (7% royalty, 3% advertising) come from a franchise directory and are used only for context.
 
 ## First clubs in Portugal
 - Population by municipality is INE's revised table for the end of 2025 (Quadro 3.1), 20 largest municipalities by people aged 15 to 64.
 - Lisbon's area is the 10 of those 20 in Greater Lisbon and the Setúbal peninsula. Porto's is the 5 in its metropolitan area.
-- Members are from 2024 and population from the end of 2025, so the national rate is slightly low.
+- Members are from 2025 and population from the end of 2025.
 
 ## Sensitivities
 - **Elasticity evidence is indirect.** German running clubs: -1.06 to -2.52, from what members said they would pay. England: -0.29 for workouts, but per visit and including home exercise. US gyms: about -1, our calculation from a trade group's survey whose text and chart disagree. The lower customer figure is used.

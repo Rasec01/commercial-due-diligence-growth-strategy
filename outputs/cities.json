@@ -1,31 +1,31 @@
 {
- "members_per_person_15_64": 0.1062,
+ "members_per_person_15_64": 0.1159,
  "one_club_share": {
-  "Lisboa": 0.0685,
-  "Sintra": 0.0973,
-  "Vila Nova de Gaia": 0.1436,
-  "Porto": 0.1682,
-  "Loures": 0.1934,
-  "Cascais": 0.1939,
-  "Braga": 0.2111,
-  "Amadora": 0.2201,
-  "Almada": 0.2309,
-  "Seixal": 0.2322,
-  "Odivelas": 0.2391,
-  "Oeiras": 0.2545
+  "Lisboa": 0.0627,
+  "Sintra": 0.0891,
+  "Vila Nova de Gaia": 0.1315,
+  "Porto": 0.154,
+  "Loures": 0.1771,
+  "Cascais": 0.1776,
+  "Braga": 0.1934,
+  "Amadora": 0.2016,
+  "Almada": 0.2115,
+  "Seixal": 0.2127,
+  "Odivelas": 0.219,
+  "Oeiras": 0.2331
  },
  "ten_clubs": {
   "Lisbon": {
    "municipalities": 10,
    "aged_15_64": 1808961,
-   "members": 192090.9967,
-   "share_needed": 0.167
+   "members": 209721.0268,
+   "share_needed": 0.153
   },
   "Porto": {
    "municipalities": 5,
    "aged_15_64": 710554,
-   "members": 75452.719,
-   "share_needed": 0.4252
+   "members": 82377.7375,
+   "share_needed": 0.3894
   }
  }
 }
