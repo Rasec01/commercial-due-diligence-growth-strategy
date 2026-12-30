@@ -99,3 +99,8 @@ tax_pt,PT,corporate_tax,20.5,%,2026,B,Lexology - Portugal 2026,https://www.lexol
 tax_mx,MX,corporate_tax,30,%,2026,A,PwC tax summary - Mexico,https://taxsummaries.pwc.com/mexico/corporate/taxes-on-corporate-income,Federal rate; a reform limits deductions from 2027
 labour_be,BE,labour_cost_hour,48.2,EUR,2024,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O; 2025 not published
 bund_10y,DE,risk_free,3.293,%,2026-11,A,Eurostat irt_lt_mcby_m,https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m,German ten-year yield
+bf_royalty,GROUP,franchise_royalty,7,% of revenue,2026,A,Basic-Fit Capital Markets Day 2026,https://downloads.ctfassets.net/n2vcrsstbkc9/2mnYyBdUZWb4nMvljAksZj/d18f47060741fe619a5076c7d8f6e4a7/CapitalMarketsDay_2026_BFIT.pdf,Slide 94; may start lower
+sf_royalty,MX,smartfit_royalty,7,% of revenue,2026,C,Franchise directory,https://feherandfeher.com/smart-fit/,Plus 3% for advertising
+pt_member_growth,PT,member_growth,10.1,% a year,2024,C,Barometro 2024 (via MySelf),https://www.myselfstudio.pt/blog/fitness-em-portugal-dados-2026,Computed: 780130 members in 2024 against 708568 in 2023
+pt_befit_members,PT,befit_members,80000,members,2026,A,Planet Fitness via HCM,https://www.healthclubmanagement.co.uk/health-club-management-news/Planet-Fitness-buys-Portugals-Be-Fit-for-1025m/363939,Approximate
+bf_capex_h1_2026,GROUP,capex_per_new_club,1.47,EUR m,H1 2026,A,Basic-Fit half-year report 2026,https://corporate.basic-fit.com/docs/Half-Year%20Report%202026%20BFIT.pdf?a=4HLSkQoddBUzvrHS1o78ai,Per newly built club - was 1.38 in H1 2025

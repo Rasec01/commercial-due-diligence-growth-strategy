@@ -2,7 +2,7 @@
 
 Spain, Portugal or Mexico? A market-entry study built on official statistics and company filings.
 
-**Status: steps 1 to 3 of 6: market size, competitors and prices, club economics.** No recommendation yet.
+**Status: steps 1 to 4 of 6: market size, competitors and prices, club economics, entry route.** No final recommendation yet.
 
 ## Market size
 
@@ -25,9 +25,10 @@ Spain's industry report puts the market at €3,235m, more than twice the offici
 | Local leader's entry plan, as advertised | Basic-Fit, €25.99 every 4 weeks | VivaGym, €30.90 a month | Smart Fit, 299 pesos a month |
 | Per month without VAT | €23.27 | €25.12 | €12.32 |
 | Share of a monthly minimum wage | 2.0% | 2.9% | 3.1% |
-| Largest chains by clubs | VivaGym 234, Basic-Fit 230, Synergym 160 | Fitness UP about 70, VivaGym 46, Solinca 35 | Smart Fit 494, Anytime 117, Planet Fitness 50 |
+| Largest chains by clubs | VivaGym 234, Basic-Fit 230, Synergym 160 | Fitness UP about 70, VivaGym 46, Solinca 35, Planet Fitness 25 | Smart Fit 494, Anytime 117, Planet Fitness 50 |
 
 - **Spain is consolidating.** VivaGym is buying Synergym (cleared on 1 October 2026, not yet closed). Together they had 394 clubs at the end of 2025, against Basic-Fit's 230.
+- **Portugal is getting crowded.** Planet Fitness bought Be-Fit (25 clubs) in October 2026 and will rebrand it. VivaGym plans to go from 46 gyms to 100 by 2030.
 - **Portugal has price room.** Basic-Fit's Spanish price would undercut VivaGym's entry plan by 9%. Some smaller chains are cheaper.
 - **Mexico needs a different price.** Basic-Fit's Spanish price is about 589 pesos, twice Smart Fit's entry plan.
 - **But Mexican members don't pay the entry price on average.** Smart Fit earned about €23 per member a month in its own Mexican gyms in January to September 2026, close to Basic-Fit's group €24.91. This is an upper estimate, because it includes visits by partner-app users who aren't counted as members.
@@ -54,6 +55,33 @@ Spain's industry report puts the market at €3,235m, more than twice the offici
 - **The base case is cautious.** It uses average clubs, including young ones, and then adds a ramp-up. With revenue 7% higher, in line with Basic-Fit's mature clubs, 30 clubs are worth €20m in Spain, €22m in Portugal and -€4m in Mexico.
 
 Spain and Portugal start from Basic-Fit's own club costs, moved to local wages and prices. Mexico uses Smart Fit's reported Mexican gyms. The judgement calls are listed in [data/assumptions.csv](data/assumptions.csv).
+
+## Build, buy or franchise
+
+| Value to Basic-Fit (NPV) | Spain | Portugal | Mexico |
+|---|---|---|---|
+| Build 30 clubs | €9m | €11m | -€12m |
+| Franchise 30 clubs at a 7% royalty | €6m | €6m | €4m |
+| Franchisee's return, against its discount rate | 8.1% vs 7.8% | 11.5% vs 7.9% | 7.7% vs 8.5% |
+| Highest price per club worth paying, before rebranding | €1.09m | €1.40m | not tested |
+| Price per club at which buying equals building | €0.68m | €0.66m | not tested |
+
+What chains have sold for, per club:
+
+| Deal | Clubs | Price per club |
+|---|---|---|
+| Basic-Fit bought McFit Spain, 2024 | 42 kept | €0.74m, about €1.4m with rebranding |
+| Basic-Fit bought Speedfit and Kraftwerk, 2026 | 26 | €1.00m |
+| Basic-Fit bought wellyou, Germany, 2026 | 41 | €1.27m (5.3x club EBITDA) |
+| VivaGym is buying Synergym, Spain | 160 | €1.0m to €1.4m (press estimate) |
+| Planet Fitness bought Be-Fit, Portugal, 2026 | 25 | €4.0m to €4.1m |
+
+- **Building beats buying at recent prices.** Only the McFit deal comes close to the price where the two are equal.
+- **Buying in Portugal looks expensive.** Planet Fitness paid about three times the most this model can justify.
+- **This depends on how long a club lasts.** Over 30 years instead of 15, the most worth paying rises to €1.86m in Spain and €2.28m in Portugal. That covers most deals, but not Be-Fit's price. Building would gain from a longer life too.
+- **Franchising is the only route that makes money for Basic-Fit in Mexico, but franchisees would lose.** They can afford a royalty of about 5.5%, not 7%. At 5.5%, 30 clubs are worth €2m to Basic-Fit and franchisees only just cover their cost of capital.
+- **Franchising in Spain needs none of Basic-Fit's own building money**, but leaves franchisees almost no margin for error.
+- **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 244,000 members, 31% of the 2024 total. Membership would have to grow 7% a year for four years. It grew 10% in 2024.
 
 Definitions differ between Europe and Mexico: see [docs/DESIGN.md](docs/DESIGN.md).
 

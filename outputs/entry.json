@@ -1,0 +1,131 @@
+{
+ "mexico_at_bearable_royalty_m": {
+  "30": 2.2364,
+  "100": 10.5322
+ },
+ "deals": {
+  "RSG Spain": {
+   "country": "ES",
+   "per_club_low": 738.0952,
+   "per_club_high": 738.0952,
+   "all_in": 1400.0,
+   "grade": "A"
+  },
+  "wellyou": {
+   "country": "DE",
+   "per_club_low": 1268.2927,
+   "per_club_high": 1268.2927,
+   "all_in": null,
+   "grade": "A"
+  },
+  "Synergym": {
+   "country": "ES",
+   "per_club_low": 1018.75,
+   "per_club_high": 1356.25,
+   "all_in": null,
+   "grade": "C"
+  },
+  "Be-Fit": {
+   "country": "PT",
+   "per_club_low": 4000.0,
+   "per_club_high": 4100.0,
+   "all_in": null,
+   "grade": "A"
+  },
+  "Speedfit and Kraftwerk": {
+   "country": "AT/DE",
+   "per_club_low": 1000.0,
+   "per_club_high": 1000.0,
+   "all_in": null,
+   "grade": "B"
+  }
+ },
+ "buy": {
+  "ES": {
+   "running_club_value": 1755.0419,
+   "conversion": 661.9048,
+   "ceiling": 1093.1372,
+   "ceiling_multiple": 3.2201,
+   "ceiling_if_club_lasts_30_years": 1856.3879,
+   "price_that_ties_with_building": 681.2941,
+   "tie_multiple": 2.0069
+  },
+  "PT": {
+   "running_club_value": 2057.4805,
+   "conversion": 661.9048,
+   "ceiling": 1395.5757,
+   "ceiling_multiple": 3.8142,
+   "ceiling_if_club_lasts_30_years": 2279.64,
+   "price_that_ties_with_building": 658.3882,
+   "tie_multiple": 1.7994
+  }
+ },
+ "franchise": {
+  "ES": {
+   "30": {
+    "royalty_per_club": 55.9681,
+    "value_to_basic_fit_m": 6.1663,
+    "franchisee_irr": 0.0809,
+    "owner_irr_without_royalty": 0.1195,
+    "franchisee_npv": 25.5148,
+    "discount_rate": 0.0782,
+    "highest_royalty_franchisee_can_bear": 0.0746
+   },
+   "100": {
+    "royalty_per_club": 55.9681,
+    "value_to_basic_fit_m": 23.1318,
+    "franchisee_irr": 0.0809,
+    "owner_irr_without_royalty": 0.1195,
+    "franchisee_npv": 25.5148,
+    "discount_rate": 0.0782,
+    "highest_royalty_franchisee_can_bear": 0.0746
+   }
+  },
+  "PT": {
+   "30": {
+    "royalty_per_club": 55.0581,
+    "value_to_basic_fit_m": 6.3004,
+    "franchisee_irr": 0.1152,
+    "owner_irr_without_royalty": 0.1539,
+    "franchisee_npv": 336.6869,
+    "discount_rate": 0.0791,
+    "highest_royalty_franchisee_can_bear": 0.1288
+   },
+   "100": {
+    "royalty_per_club": 55.0581,
+    "value_to_basic_fit_m": 23.7385,
+    "franchisee_irr": 0.1152,
+    "owner_irr_without_royalty": 0.1539,
+    "franchisee_npv": 336.6869,
+    "discount_rate": 0.0791,
+    "highest_royalty_franchisee_can_bear": 0.1288
+   }
+  },
+  "MX": {
+   "30": {
+    "royalty_per_club": 48.2836,
+    "value_to_basic_fit_m": 4.0805,
+    "franchisee_irr": 0.0766,
+    "owner_irr_without_royalty": 0.1157,
+    "franchisee_npv": -62.7284,
+    "discount_rate": 0.0853,
+    "highest_royalty_franchisee_can_bear": 0.0552
+   },
+   "100": {
+    "royalty_per_club": 48.2836,
+    "value_to_basic_fit_m": 16.0941,
+    "franchisee_irr": 0.0766,
+    "owner_irr_without_royalty": 0.1157,
+    "franchisee_npv": -62.7284,
+    "discount_rate": 0.0853,
+    "highest_royalty_franchisee_can_bear": 0.0552
+   }
+  }
+ },
+ "portugal_room": {
+  "members_needed_k": 243.768,
+  "share_of_2024_members": 0.3125,
+  "growth_needed": 0.0703,
+  "growth_2024": 0.101
+ }
+}

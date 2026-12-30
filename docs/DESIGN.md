@@ -8,7 +8,7 @@ Independent student project from public information. Not commissioned by or conn
 1. Sourced data and market size (done)
 2. Competitors and prices (done)
 3. Club economics by country, with ramp-up (done)
-4. Entry route: build, buy or franchise
+4. Entry route: build, buy or franchise (done)
 5. Sensitivities, including price elasticity as an assumed range
 6. Excel model and consulting deck
 
@@ -43,6 +43,16 @@ Independent student project from public information. Not commissioned by or conn
 - **Mexico** uses Smart Fit's build cost for all its countries, because it gives none for Mexico.
 - **Discount rates** are in euros: German ten-year yield, equity premium, country premium and debt cost, weighted 65/35.
 - Not included: resale value, tax on dividends, currency moves, members lost by nearby Basic-Fit clubs in Spain.
+
+## Entry route
+- **Buying**: a bought club is assumed to reach Basic-Fit's own economics at once. That favours buying. It runs 15 more years with no resale value, which counts against it.
+- **Rebranding** costs €0.66m per club: Basic-Fit's €1.4m all-in figure for McFit Spain, less the price net of cash (€31m) over the 42 clubs it kept. The €31m covered 47 clubs, so the split is approximate.
+- **Building** already includes a country team in the programme figures. Buying is compared per club, without one.
+- **Franchising**: Basic-Fit's stated 7% royalty, less a support team at a quarter of a stand-alone one (judgement). Entry fees, the local marketing charge and the franchisee's own head office are left out, so real franchisee returns would be lower.
+- **Synergym's price isn't public.** The range is 6 to 8 times 2025 EBITDA, a press estimate.
+- **Be-Fit's profit isn't public**, so its price can't be shown as a multiple. The price may include property or growth sites that weren't disclosed.
+- **Growth in Portugal** is computed from two yearly totals read through a secondary source.
+- Smart Fit's Mexican franchise terms (7% royalty, 3% advertising) come from a franchise directory and are used only for context.
 
 ## Checks against figures not used to build the model
 - Spain's club margin is 42%. Synergym reports an average above 40%.

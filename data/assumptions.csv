@@ -13,3 +13,4 @@ office_es,0.25,share of group overhead per club,Spain already has a country team
 office_pt,0.50,share of group overhead per club,Partly run from Spain
 office_mx,1.00,share of group overhead per club,Full stand-alone team
 office_floor,50,clubs,A new country pays for at least this many clubs' worth of overhead
+franchise_team,0.25,share of a stand-alone team,Selection and support only; franchisees run and pay for the clubs
