@@ -2,7 +2,7 @@
 
 Spain, Portugal or Mexico? A market-entry study built on official statistics and company filings.
 
-**Status: steps 1 and 2 of 6, market size, competitors and prices.** No recommendation yet.
+**Status: steps 1 to 3 of 6: market size, competitors and prices, club economics.** No recommendation yet.
 
 ## Market size
 
@@ -25,13 +25,35 @@ Spain's industry report puts the market at €3,235m, more than twice the offici
 | Local leader's entry plan, as advertised | Basic-Fit, €25.99 every 4 weeks | VivaGym, €30.90 a month | Smart Fit, 299 pesos a month |
 | Per month without VAT | €23.27 | €25.12 | €12.32 |
 | Share of a monthly minimum wage | 2.0% | 2.9% | 3.1% |
-| Largest chains by clubs | VivaGym 234, Basic-Fit 230, Synergym 160 | Fitness UP about 70, VivaGym 42, Solinca 35 | Smart Fit 494, Anytime 117, Planet Fitness 50 |
+| Largest chains by clubs | VivaGym 234, Basic-Fit 230, Synergym 160 | Fitness UP about 70, VivaGym 46, Solinca 35 | Smart Fit 494, Anytime 117, Planet Fitness 50 |
 
 - **Spain is consolidating.** VivaGym is buying Synergym (cleared on 1 October 2026, not yet closed). Together they had 394 clubs at the end of 2025, against Basic-Fit's 230.
 - **Portugal has price room.** Basic-Fit's Spanish price would undercut VivaGym's entry plan by 9%. Some smaller chains are cheaper.
 - **Mexico needs a different price.** Basic-Fit's Spanish price is about 589 pesos, twice Smart Fit's entry plan.
 - **But Mexican members don't pay the entry price on average.** Smart Fit earned about €23 per member a month in its own Mexican gyms in January to September 2026, close to Basic-Fit's group €24.91. This is an upper estimate, because it includes visits by partner-app users who aren't counted as members.
 - A Smart Fit club in Mexico brings in about €0.69m a year. Basic-Fit's group average works out at €0.87m.
+
+## What one club earns
+
+| Base case, per club | Spain | Portugal | Mexico |
+|---|---|---|---|
+| Yearly revenue | €800k | €787k | €690k |
+| Profit after rent, before marketing and head office | €339k (42%) | €366k (47%) | €299k (43%) |
+| Cost to build | €1.23m | €1.16m | €1.00m |
+| Return over 15 years (IRR, after tax) | 11.9% | 15.4% | 11.6% |
+| Discount rate | 7.8% | 7.9% | 8.5% |
+| Value created (NPV) | €0.41m | €0.74m | €0.23m |
+| Drop in members or price that wipes out the value | 8% | 14% | 6% |
+| 30 clubs, after paying for a country team | €9m | €11m | -€12m |
+| 100 clubs, after paying for a country team | €25m | €42m (but see market size) | -€20m |
+
+- **Portugal earns the most per club**, mainly because wages are lower. The market is too small for 100 clubs, so the 30-club line is the realistic one.
+- **Portugal's lead depends on build cost.** VivaGym's announced budget works out at about €1.85m per new club, though it may include other spending. At that cost, 30 clubs would lose €7m.
+- **Mexico's clubs are profitable, but not enough to pay for a stand-alone country team.** With half the team, 30 clubs roughly break even.
+- **Margins for error are thin everywhere.** 10% fewer members makes all three programmes lose money.
+- **The base case is cautious.** It uses average clubs, including young ones, and then adds a ramp-up. With revenue 7% higher, in line with Basic-Fit's mature clubs, 30 clubs are worth €20m in Spain, €22m in Portugal and -€4m in Mexico.
+
+Spain and Portugal start from Basic-Fit's own club costs, moved to local wages and prices. Mexico uses Smart Fit's reported Mexican gyms. The judgement calls are listed in [data/assumptions.csv](data/assumptions.csv).
 
 Definitions differ between Europe and Mexico: see [docs/DESIGN.md](docs/DESIGN.md).
 

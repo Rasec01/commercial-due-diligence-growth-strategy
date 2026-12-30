@@ -41,3 +41,61 @@ mx_vat,MX,vat,16,%,2026,B,Mexican VAT guide citing SAT,https://trykintsugi.com/e
 es_min_wage,ES,min_wage_month,1425,EUR,2026-S2,A,Eurostat earn_mw_cur,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?geo=ES&geo=PT&currency=EUR&sinceTimePeriod=2025-S2,Spread over 12 payments
 pt_min_wage,PT,min_wage_month,1073,EUR,2026-S2,A,Eurostat earn_mw_cur,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?geo=ES&geo=PT&currency=EUR&sinceTimePeriod=2025-S2,Spread over 12 payments
 mx_min_wage,MX,min_wage_month,9582.47,MXN,2026,B,CONASAMI (via EY),https://www.ey.com/es_mx/technical/tax/boletines-fiscales/incremento-salarios-minimos-2026,General zone
+bf_club_revenue,GROUP,club_revenue,1398.8,EUR m,2025,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club revenue
+bf_personnel,GROUP,club_personnel,261.2,EUR m,2025,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club personnel costs
+bf_other_opex,GROUP,club_other_opex,343.2,EUR m,2025,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Other club operating costs
+bf_rent,GROUP,club_rent,295.1,EUR m,2025,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Rent costs opened clubs
+bf_clubs_2024,GROUP,clubs_owned,1575,clubs,2024-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_clubs_be,BE,clubs_owned,236,clubs,2025-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_clubs_lu,LU,clubs_owned,10,clubs,2025-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_clubs_fr,FR,clubs_owned,894,clubs,2025-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_clubs_de,DE,clubs_owned,44,clubs,2025-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_clubs_es_2024,ES,clubs_owned,209,clubs,2024-12-31,A,Basic-Fit full-year 2025 press release,https://corporate.basic-fit.com/docs/Basic%20Fit%20reports%20Full%20Year%202025%20results?q=5bLuhgsbsuV7MTlgUQ4HIf,Club table
+bf_mature_profit,GROUP,mature_club_ebitda_less_rent,369,EUR k,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Mature clubs
+bf_mature_roic,GROUP,mature_club_roic,31,%,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Mature clubs
+bf_maintenance,GROUP,maintenance_per_club,60,EUR k,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Maintenance capex
+bf_marketing,GROUP,marketing_share,4.8,% of revenue,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Overhead and marketing
+bf_overhead,GROUP,overhead_excl_marketing,89.0,EUR m,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Overhead and marketing
+bf_es_revenue,ES,basic_fit_revenue,175.5,EUR m,2025,B,BDO with 2Playbook data,https://www.bdo.es/es-es/publicaciones/publicaciones-tecnicas/nuestros-informes/perspectivas-del-mercado-del-fitness-en-espana-para-2026,Revenue ranking - Spain only
+sf_capex_gym,GROUP,smartfit_capex_per_own_gym,6.3,BRL m,2025,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Expansion capex per new own gym - all countries
+sf_selling,GROUP,smartfit_selling_share,7.5,% of revenue,2025,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Selling expenses
+sf_maintenance,GROUP,smartfit_maintenance_share,7.1,% of mature revenue,2025,A,Smart Fit 3Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/213c50e6-a3d6-c8fb-4e91-f0d12cf90ad2?origin=1,Maintenance capex
+es_synergym_capex,ES,capex_per_new_club,1.0,EUR m,2025,B,Synergym via Gym Factory,https://gymfactory.net/2025/11/17/synergym-refuerza-su-plan-de-expansion-con-la-apertura-de-un-gimnasio-de-mas-de-1-000-m%C2%B2-en-esplugues-de-llobregat-en-2026/,Close to EUR 1m
+es_synergym_margin,ES,club_ebitda_margin,40,%,2025,B,Synergym via Gym Factory,https://gymfactory.net/2025/11/17/synergym-refuerza-su-plan-de-expansion-con-la-apertura-de-un-gimnasio-de-mas-de-1-000-m%C2%B2-en-esplugues-de-llobregat-en-2026/,Average above 40%
+pt_vivagym_plan,PT,vivagym_investment,100,EUR m,2026-2030,B,VivaGym via Jornal Económico,https://jornaleconomico.sapo.pt/noticias/vivagym-investe-100-milhoes-em-portugal-para-chegar-aos-100-ginasios-ate-2030/,To grow from 46 to 100 gyms
+labour_es,ES,labour_cost_hour,26.4,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+labour_pt,PT,labour_cost_hour,19.4,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+labour_fr,FR,labour_cost_hour,44.3,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+labour_nl,NL,labour_cost_hour,47.9,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+labour_de,DE,labour_cost_hour,45,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+labour_lu,LU,labour_cost_hour,56.8,EUR,2025,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O
+price_level_es,ES,pli_price_level,89.7,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_pt,PT,pli_price_level,82.5,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_fr,FR,pli_price_level,108.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_nl,NL,pli_price_level,117.2,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_de,DE,pli_price_level,111.7,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_lu,LU,pli_price_level,132.0,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+price_level_be,BE,pli_price_level,112.3,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category GDP
+construction_es,ES,pli_construction,78.3,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_pt,PT,pli_construction,63.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_fr,FR,pli_construction,117.8,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_nl,NL,pli_construction,119.4,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_de,DE,pli_construction,145.1,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_lu,LU,pli_construction,127.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+construction_be,BE,pli_construction,85.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0502
+machinery_es,ES,pli_machinery,103.3,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_pt,PT,pli_machinery,98.2,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_fr,FR,pli_machinery,104.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_nl,NL,pli_machinery,103.4,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_de,DE,pli_machinery,98.2,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_lu,LU,pli_machinery,100.7,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+machinery_be,BE,pli_machinery,100.9,EU27=100,2024,A,Eurostat prc_ppp_ind,https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind,Category A0501
+crp_es,ES,country_risk_premium,1.48,%,2026-07,B,Damodaran (via InvestLog),https://tools.theinvestlog.com/indicators/country-risk-premiums/,July 2026 update
+crp_pt,PT,country_risk_premium,1.48,%,2026-07,B,Damodaran (via InvestLog),https://tools.theinvestlog.com/indicators/country-risk-premiums/,July 2026 update
+crp_mx,MX,country_risk_premium,2.72,%,2026-07,B,Damodaran (via InvestLog),https://tools.theinvestlog.com/indicators/country-risk-premiums/,July 2026 update
+erp,GROUP,mature_equity_premium,4.2,%,2026-07,B,Damodaran (via InvestLog),https://tools.theinvestlog.com/indicators/country-risk-premiums/,Total ERP less country premium
+tax_es,ES,corporate_tax,25,%,2026,B,Damodaran country table,https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html,Corporate tax rate
+tax_pt,PT,corporate_tax,20.5,%,2026,B,Lexology - Portugal 2026,https://www.lexology.com/library/detail.aspx?g=31fe1768-093c-4f2e-8b8a-ddc928bb3067,19% plus 1.5% municipal; state surcharge left out
+tax_mx,MX,corporate_tax,30,%,2026,A,PwC tax summary - Mexico,https://taxsummaries.pwc.com/mexico/corporate/taxes-on-corporate-income,Federal rate; a reform limits deductions from 2027
+labour_be,BE,labour_cost_hour,48.2,EUR,2024,A,Eurostat lc_lci_lev,https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev,B-S excluding O; 2025 not published
+bund_10y,DE,risk_free,3.293,%,2026-11,A,Eurostat irt_lt_mcby_m,https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m,German ten-year yield

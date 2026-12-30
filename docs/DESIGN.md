@@ -7,7 +7,7 @@ Independent student project from public information. Not commissioned by or conn
 ## Steps
 1. Sourced data and market size (done)
 2. Competitors and prices (done)
-3. Club economics by country, with ramp-up
+3. Club economics by country, with ramp-up (done)
 4. Entry route: build, buy or franchise
 5. Sensitivities, including price elasticity as an assumed range
 6. Excel model and consulting deck
@@ -36,7 +36,22 @@ Independent student project from public information. Not commissioned by or conn
 - Smart Fit's page doesn't say whether VAT is included. The model assumes it is.
 - Grade C prices are the lowest found by third parties at some clubs, not national prices.
 
+## Club economics
+- **Spain's revenue per club** is Basic-Fit's 2025 Spanish revenue (2Playbook, via BDO) over the average number of clubs. Members per club are the group average, so revenue per member is derived, not reported.
+- **Staff costs** scale fully with hourly labour costs. **Rent and other costs** move half of the local price gap, because no public source gives gym rents by country. Moving that from none to all shifts both countries but keeps Portugal ahead.
+- **Portugal** charges the Spanish customer price; the higher VAT comes out of revenue.
+- **Mexico** uses Smart Fit's build cost for all its countries, because it gives none for Mexico.
+- **Discount rates** are in euros: German ten-year yield, equity premium, country premium and debt cost, weighted 65/35.
+- Not included: resale value, tax on dividends, currency moves, members lost by nearby Basic-Fit clubs in Spain.
+
+## Checks against figures not used to build the model
+- Spain's club margin is 42%. Synergym reports an average above 40%.
+- Spain's build cost is €1.23m. Synergym says close to €1m.
+- Spain's club covers its costs at 1,670 members. Basic-Fit says 1,400 to 1,500, so the model's costs are on the high side.
+- The average Basic-Fit club makes €309k in the model. Basic-Fit reports €369k for mature clubs.
+
 ## Known limits
+- Mexico's 2027 tax reform keeps the 30% rate but limits deductions. The model tests a 35% effective rate; the real effect isn't known yet.
 - Basic-Fit's own page moved Spanish prices from 24.99, 29.99 and 34.99 to 25.99, 32.99 and 35.99 in December 2026. Its 2025 revenue per member is from before that rise.
 - Fitness UP's site says both "more than 50" and "more than 70" gyms, and counts some that haven't opened.
 - DENUE lists 329 Smart Fit gyms; the company reports 465. The register misses gyms, so it can't be used as a full competitor map.

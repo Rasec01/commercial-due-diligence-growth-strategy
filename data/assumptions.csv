@@ -1,0 +1,15 @@
+id,value,unit,why
+ramp_year1,0.60,share of mature members,Basic-Fit clubs pass 1000 members in 30 days against about 2900 when mature
+ramp_year2,0.85,share of mature members,Judgement; Smart Fit calls a gym mature after 24 months
+horizon,15,years,Life of one club with yearly maintenance and no resale value
+inflation,0.02,a year,Prices and costs rise together
+fit_out_share,0.50,share of capex,Building work against equipment; Basic-Fit gives no split
+cost_pass_through,0.50,share of the local price gap,Rent and other costs sit halfway between the group average and a full local-price adjustment
+beta,1.2,,Judgement for a consumer operator with leases
+equity_weight,0.65,,Judgement
+debt_cost,0.055,before tax,Judgement
+clubs_per_year,20,clubs,100 clubs over five years
+office_es,0.25,share of group overhead per club,Spain already has a country team
+office_pt,0.50,share of group overhead per club,Partly run from Spain
+office_mx,1.00,share of group overhead per club,Full stand-alone team
+office_floor,50,clubs,A new country pays for at least this many clubs' worth of overhead
