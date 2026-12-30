@@ -2,7 +2,7 @@
 
 Spain, Portugal or Mexico? A market-entry study built on official statistics and company filings.
 
-**Status: steps 1 to 4 of 6: market size, competitors and prices, club economics, entry route.** No final recommendation yet.
+**Status: steps 1 to 5 of 6: market size, competitors and prices, club economics, entry route, sensitivities.** No final recommendation yet.
 
 ## Market size
 
@@ -82,6 +82,36 @@ What chains have sold for, per club:
 - **Franchising is the only route that makes money for Basic-Fit in Mexico, but franchisees would lose.** They can afford a royalty of about 5.5%, not 7%. At 5.5%, 30 clubs are worth €2m to Basic-Fit and franchisees only just cover their cost of capital.
 - **Franchising in Spain needs none of Basic-Fit's own building money**, but leaves franchisees almost no margin for error.
 - **Portugal has room for 30 clubs, not for everyone's plans.** Those 30 plus VivaGym's 54 need about 244,000 members, 31% of the 2024 total. Membership would have to grow 7% a year for four years. It grew 10% in 2024.
+
+## What would change the answer
+
+| 30 clubs | Spain | Portugal | Mexico |
+|---|---|---|---|
+| Value in the base case | €9m | €11m | -€12m |
+| Change in members that brings value to zero | -6% | -7% | +10% |
+| Rise in build cost that brings value to zero | 29% | 36% | loses already |
+| Share of 20,000 test cases that make money | 54% | 49% | 14% |
+| Same, with Spain and Portugal at Basic-Fit's latest members per club | 72% | 65% | 14% |
+
+The test cases move members, prices, costs, build cost, team size, discount rate and club life together, evenly across the ranges in [data/ranges.csv](data/ranges.csv). Many of those ranges are judgement, so these are shares of cases, not probabilities.
+
+- **Members matter most.** They outweigh every other input in all three countries. The latest figure, 3,035 per club against 2,902 in the base case, lifts 30 clubs to €16m in Spain and €18m in Portugal.
+- **Spain and Portugal are close to a tie.** Portugal's lead disappears with 1% fewer members or a 6% dearer build.
+- **Spain's hidden risk is its own clubs.** If 5.8% of a new club's members come from another Basic-Fit club, the gain is gone. The base case ignores this, and Basic-Fit publishes no figure.
+- **Mexico stays negative in most cases.** It needs about 10% more members, or a country team at 37% of full size.
+
+### Price
+
+No study found measures a European low-cost gym. The nearest ones ([data/elasticity.csv](data/elasticity.csv)) run from -0.3 to -2.5, so the model tests that whole range. An elasticity of -1 means a 10% price rise loses about 10% of members.
+
+| Value of 30 clubs after a 10% price rise | Spain | Portugal |
+|---|---|---|
+| Members barely react (-0.3) | €20m | €22m |
+| Members react in proportion (-1) | €9m | €11m |
+| Members react strongly (-2) | -€5m | -€4m |
+| Strongest reaction before value reaches zero | -1.6 | -1.7 |
+
+The evidence can't say whether a price rise or a price cut would pay, so the case for entry shouldn't rest on either.
 
 Definitions differ between Europe and Mexico: see [docs/DESIGN.md](docs/DESIGN.md).
 

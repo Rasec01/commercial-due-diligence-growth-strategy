@@ -73,12 +73,12 @@ def discount_rate(country):
     return a["equity_weight"] * equity + (1 - a["equity_weight"]) * a["debt_cost"] * (1 - tax)
 
 
-def cash_flows(country, members=1.0, price=1.0, costs=1.0, capex=1.0, overhead=0.0, tax=None):
+def cash_flows(country, members=1.0, price=1.0, costs=1.0, capex=1.0, overhead=0.0, tax=None, years=None):
     """After-tax cash of one club from the opening year (0) to the end of its life."""
     k, a = club(country), assumptions()
     tax = d.facts()[f"tax_{country.lower()}"]["value"] / 100 if tax is None else tax
     build = k["capex"] * capex
-    flows, years = [-build], int(a["horizon"])
+    flows, years = [-build], years or int(a["horizon"])
     for t in range(1, years + 1):
         ramp = {1: a["ramp_year1"], 2: a["ramp_year2"]}.get(t, 1.0)
         up = (1 + a["inflation"]) ** (t - 1)
@@ -134,10 +134,10 @@ def overhead(country, clubs):
     return per_club * a[f"office_{country.lower()}"] * max(clubs, floor)
 
 
-def programme(country, clubs=100, **shift):
+def programme(country, clubs=100, rate=None, team_size=1.0, **shift):
     """NPV in millions of opening `clubs` at a steady pace, with the country team on top."""
-    a, r = assumptions(), discount_rate(country)
-    pace, life = a["clubs_per_year"], int(a["horizon"])
+    a, r = assumptions(), discount_rate(country) if rate is None else rate
+    pace, life = a["clubs_per_year"], shift.get("years") or int(a["horizon"])
     tax = d.facts()[f"tax_{country.lower()}"]["value"] / 100
     one = npv(cash_flows(country, **shift), r)
     total, left, year = 0, clubs, 0
@@ -145,7 +145,7 @@ def programme(country, clubs=100, **shift):
         n = min(pace, left)
         total += n * one * (1 + a["inflation"]) ** year / (1 + r) ** year
         left, year = left - n, year + 1
-    team = overhead(country, clubs) * (1 - tax)
+    team = overhead(country, clubs) * team_size * (1 - tax)
     total -= sum(team * (1 + a["inflation"]) ** (t - 1) / (1 + r) ** t for t in range(1, life + year))
     return total / 1000
 

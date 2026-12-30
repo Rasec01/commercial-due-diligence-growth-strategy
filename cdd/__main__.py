@@ -1,5 +1,5 @@
 import json
-from . import competitors, data, economics, entry, market
+from . import competitors, data, economics, entry, market, sensitivity
 
 
 def rounded(x):
@@ -22,6 +22,7 @@ def main():
                                    "scenarios": {g: economics.scenarios(g) for g in economics.COUNTRIES},
                                    "checks": economics.checks()}),
         "entry.json": rounded(entry.summary()),
+        "sensitivity.json": rounded(sensitivity.summary()),
     }
     for name, out in steps.items():
         (data.ROOT / "outputs" / name).write_text(json.dumps(out, indent=1, ensure_ascii=False))

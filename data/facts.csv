@@ -104,3 +104,5 @@ sf_royalty,MX,smartfit_royalty,7,% of revenue,2026,C,Franchise directory,https:/
 pt_member_growth,PT,member_growth,10.1,% a year,2024,C,Barometro 2024 (via MySelf),https://www.myselfstudio.pt/blog/fitness-em-portugal-dados-2026,Computed: 780130 members in 2024 against 708568 in 2023
 pt_befit_members,PT,befit_members,80000,members,2026,A,Planet Fitness via HCM,https://www.healthclubmanagement.co.uk/health-club-management-news/Planet-Fitness-buys-Portugals-Be-Fit-for-1025m/363939,Approximate
 bf_capex_h1_2026,GROUP,capex_per_new_club,1.47,EUR m,H1 2026,A,Basic-Fit half-year report 2026,https://corporate.basic-fit.com/docs/Half-Year%20Report%202026%20BFIT.pdf?a=4HLSkQoddBUzvrHS1o78ai,Per newly built club - was 1.38 in H1 2025
+bf_members_per_club_q3_2026,GROUP,members_per_club,3035,members,Q3 2026,B,Basic-Fit Q3 2026 call (transcript),https://stockanalysis.com/quote/ams/BFIT/transcripts/654782-q3-2026-tu/,Up 6% on a year earlier
+bf_members_mature_club,GROUP,members_per_club,3200,members,Q3 2026,C,Basic-Fit Q3 2026 call (via Casteleijn),https://kevincasteleijn.substack.com/p/basic-fit-bfit-q3-2026-trading-update,About 1450 mature clubs

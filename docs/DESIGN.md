@@ -9,7 +9,7 @@ Independent student project from public information. Not commissioned by or conn
 2. Competitors and prices (done)
 3. Club economics by country, with ramp-up (done)
 4. Entry route: build, buy or franchise (done)
-5. Sensitivities, including price elasticity as an assumed range
+5. Sensitivities, including price elasticity as an assumed range (done)
 6. Excel model and consulting deck
 
 ## Source grades
@@ -54,6 +54,15 @@ Independent student project from public information. Not commissioned by or conn
 - **Growth in Portugal** is computed from two yearly totals read through a secondary source.
 - Smart Fit's Mexican franchise terms (7% royalty, 3% advertising) come from a franchise directory and are used only for context.
 
+## Sensitivities
+- **Elasticity evidence is indirect.** German running clubs: -1.06 to -2.52, from what members said they would pay. England: -0.29 for workouts, but per visit and including home exercise. US gyms: about -1, our calculation from a trade group's survey whose text and chart disagree. The lower customer figure is used.
+- **Spain's 2012 VAT rise isn't used.** The trade body said gyms lost 30% of members when VAT went from 8% to 21%, but Spain was in recession and many gyms absorbed the rise.
+- **Club costs stay fixed when members change.** With fixed costs, any elasticity weaker than -1 favours a price rise and any stronger one favours a cut. Real costs and crowding would rise with members, so gains from price cuts are overstated.
+- **Members lost from own clubs** count as no new revenue. The 0% to 10% range is judgement.
+- **Test cases** share one discount-rate change and one club life across countries. Other inputs move independently. The random seed is fixed.
+- **Ranges lean to the downside**, mainly through Portugal's build cost and Spain's own-club losses.
+- **Latest members per club** comes from the Q3 2026 call. The base case stays on 2025 so that members, revenue and costs cover the same year.
+
 ## Checks against figures not used to build the model
 - Spain's club margin is 42%. Synergym reports an average above 40%.
 - Spain's build cost is €1.23m. Synergym says close to €1m.
@@ -65,6 +74,6 @@ Independent student project from public information. Not commissioned by or conn
 - Basic-Fit's own page moved Spanish prices from 24.99, 29.99 and 34.99 to 25.99, 32.99 and 35.99 in December 2026. Its 2025 revenue per member is from before that rise.
 - Fitness UP's site says both "more than 50" and "more than 70" gyms, and counts some that haven't opened.
 - DENUE lists 329 Smart Fit gyms; the company reports 465. The register misses gyms, so it can't be used as a full competitor map.
-- No reliable price elasticity for gym memberships was found. It will be an assumption tested over a range.
+- No price elasticity for a European low-cost gym was found. See Sensitivities.
 - Mexico's members: a 2024 trade survey gives 7.2m, but its scaling isn't published. INEGI's 2025 sports survey (4,235 people aged 12+) gives 10.2% exercising mainly in a private club or gym, 11.2m people, 95% range 9.0% to 11.4%. That counts users, not paying members, and includes sports clubs, so it is the upper end.
 - Spain has two market sizes that scope doesn't explain. España Activa / Deloitte (€3,235m, 2025) covers private centres only, without VAT, excluding municipal and boutique centres. It equals 7.053m members x €38.2 x 12, scaled up from operator answers covering 50% of chain centres. Official turnover (€1,254m, 2024) counts only firms whose main activity is fitness. The official figure is the base case because it is measured, not extrapolated; the industry figure is the high case.
