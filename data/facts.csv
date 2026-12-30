@@ -1,0 +1,24 @@
+id,country,metric,value,unit,period,grade,source,url,locator
+bf_clubs_owned,GROUP,clubs_owned,1660,clubs,2025-12-31,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Club network table
+bf_clubs_es,ES,clubs_owned,230,clubs,2025-12-31,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Club network table
+bf_members_per_club,GROUP,members_per_club,2902,members,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Average memberships per club
+bf_yield,GROUP,revenue_per_member_month,24.91,EUR,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Yield
+bf_capex_new_club,GROUP,capex_per_new_club,1.33,EUR m,2025,A,Basic-Fit annual report 2025,https://annualreport.basic-fit.com/2025/mbr/business-and-financial-review,Initial capex
+bf_breakeven_low,GROUP,breakeven_members,1400,members,2026,A,Basic-Fit Capital Markets Day 2026,https://downloads.ctfassets.net/n2vcrsstbkc9/2mnYyBdUZWb4nMvljAksZj/d18f47060741fe619a5076c7d8f6e4a7/CapitalMarketsDay_2026_BFIT.pdf,Slides 29-30
+bf_breakeven_high,GROUP,breakeven_members,1500,members,2026,A,Basic-Fit Capital Markets Day 2026,https://downloads.ctfassets.net/n2vcrsstbkc9/2mnYyBdUZWb4nMvljAksZj/d18f47060741fe619a5076c7d8f6e4a7/CapitalMarketsDay_2026_BFIT.pdf,Slides 29-30
+es_market_dbk,ES,market_revenue,1650,EUR m,2025,B,Informa DBK (via Bizkaia Kirolbidepro),https://www.bizkaia.eus/es/kirolbidepro/publicacion-detalle/-/asset_publisher/hAfe1q5ipej5/content/espainiako-gimnasioen-merkatuak-10eko-fakturazio-hazkundearekin-itxi-du-2025.-urtea/880303,Provisional 2025
+es_market_dbk_2024,ES,market_revenue,1500,EUR m,2024,B,Informa DBK (via Emprendedores),https://emprendedores.es/franquicias/analisis-sectoriales/gimnasios-oportunidades-en-franquicia-2026/,2024 estimate
+pt_members,PT,members,0.78013,m,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
+pt_market_pa,PT,market_revenue,345.073951,EUR m,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
+pt_clubs,PT,clubs,1282,clubs,2024,B,Portugal Activo Barometro 2024 (via Retos),https://www.revistaretos.org/index.php/retos/article/download/118608/84900/515278,Introduction
+mx_market_report,MX,market_revenue_usd,219.32,USD m,2025,C,Informes de Expertos,https://www.informesdeexpertos.com/informes/mercado-de-gimnasios-en-mexico,Headline estimate
+mx_smartfit_revenue,MX,smartfit_revenue_brl,1554.1,BRL m,2025,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Net revenue by region
+mx_smartfit_members_own,MX,smartfit_members_own,1.007,m,2025-12-31,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Members in own gyms
+mx_smartfit_gyms,MX,smartfit_gyms,465,clubs,2025-12-31,A,Smart Fit 4Q25 results,https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/544a3617-557a-963c-e276-3ea9cc4f7243?origin=2,Own and franchised
+es_members,ES,members,7.053,m,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 22
+es_market_ea,ES,market_revenue,3235,EUR m,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 22 - excludes VAT and municipal and boutique centres (p. 8)
+es_white_space,ES,new_gym_opportunities,918,clubs,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 52
+es_members_chain_centre,ES,members_per_chain_centre,2715,members,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 21
+es_fee,ES,revenue_per_member_month,38.2,EUR,2025,B,España Activa / Deloitte annual report 2025,https://4icvesport.org/wp-content/uploads/2026/11/deloitte_informe_fitness_espana_2025.pdf,p. 22
+mx_members_mf,MX,members,7.2,m,2024,B,Mercado Fitness Radiografia Mexico 2024,https://mercadofitness.com/pdf/radiografia-mexico-2024-mercado-fitness.pdf,460-gym online survey scaled to 20642 gyms - scaling not published
+mx_fee_median,MX,fee_month_mxn,800,MXN,2024,B,Mercado Fitness Radiografia Mexico 2024,https://mercadofitness.com/pdf/radiografia-mexico-2024-mercado-fitness.pdf,Median monthly fee

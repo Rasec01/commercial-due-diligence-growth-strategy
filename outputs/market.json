@@ -1,0 +1,91 @@
+{
+ "official": {
+  "ES": {
+   "revenue_eur_m": 1253.59,
+   "year": 2024,
+   "adults_m": 32.26095,
+   "eur_per_adult": 38.85781416852262,
+   "growth_last_year": 0.13179729327109735
+  },
+  "PT": {
+   "revenue_eur_m": 359.65,
+   "year": 2024,
+   "adults_m": 7.202238,
+   "eur_per_adult": 49.935867156847635,
+   "growth_last_year": 0.14600261287958438
+  },
+  "MX": {
+   "revenue_eur_m": 1358.2856696032945,
+   "year": 2023,
+   "adults_m": 89.055344,
+   "eur_per_adult": 15.25215229760153,
+   "growth_last_year": null
+  }
+ },
+ "members_m": {
+  "ES": [
+   7.053,
+   7.053
+  ],
+  "PT": [
+   0.78013,
+   0.78013
+  ],
+  "MX": [
+   7.2,
+   11.180513
+  ]
+ },
+ "absorption": {
+  "ES": {
+   "members_needed_m": 0.2902,
+   "revenue_needed_eur_m": 86.746584,
+   "share_of_revenue": 0.06919852902464123,
+   "share_of_members_low": 0.041145611796398696,
+   "share_of_members_high": 0.041145611796398696
+  },
+  "PT": {
+   "members_needed_m": 0.2902,
+   "revenue_needed_eur_m": 86.746584,
+   "share_of_revenue": 0.2411972306409009,
+   "share_of_members_low": 0.37198928383730917,
+   "share_of_members_high": 0.37198928383730917
+  },
+  "MX": {
+   "members_needed_m": 0.2902,
+   "revenue_needed_eur_m": 86.746584,
+   "share_of_revenue": 0.06386475683376347,
+   "share_of_members_low": 0.025955875191057874,
+   "share_of_members_high": 0.04030555555555556
+  }
+ },
+ "reconciliation": {
+  "es_official_2024": 1253.59,
+  "es_dbk_2024": 1500.0,
+  "es_espana_activa_2025": 3235.0,
+  "es_espana_activa_rebuilt": 3233.0951999999997,
+  "es_share_if_espana_activa": 0.026815018238021637,
+  "mx_mxn_month_per_member": 301.5740046296296,
+  "mx_mxn_month_per_user": 194.20690565212286,
+  "mx_users": {
+   "share": 0.10206283068368899,
+   "se": 0.006189092147330934,
+   "users_m": 11.180513,
+   "sample": 4235,
+   "gym_sample": 436
+  },
+  "pt_official_2024": 359.65,
+  "pt_industry_2024": 345.073951,
+  "pt_gap": 0.042240363138856374,
+  "pt_penetration": 0.06850924659236467,
+  "mx_census_2023": 1358.2856696032945,
+  "mx_report_2025": 194.08849557522126,
+  "mx_smartfit_2025": 246.4009386098427,
+  "mx_smartfit_eur_member_month": 20.39067681312833,
+  "mx_denue_smartfit": 329,
+  "mx_smartfit_reported": 465.0,
+  "mx_denue_gyms": 30365,
+  "mx_small_share_revenue": 0.6561009340115753,
+  "mx_small_share_units": 0.9663120567375887
+ }
+}
