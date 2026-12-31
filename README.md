@@ -2,6 +2,8 @@
 
 Spain, Portugal or Mexico? A market-entry study built on official statistics and company filings.
 
+**[Slide deck (PDF)](Basic-Fit_market_entry_deck.pdf)** · **[Excel model](Basic-Fit_market_entry_model.xlsx)**
+
 **Recommendation: approve a staged entry into Portugal, not 100 clubs at once.**
 
 - **Portugal**: build 10 clubs first, around Lisbon, then go to 30 if members, build cost and margin hold. 30 clubs are worth about €15m.
